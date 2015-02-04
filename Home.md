@@ -1,7 +1,7 @@
 # 核心、新技术重要资料汇总
 
 ## Memcached
-* [Memcached全面剖析--PDF总结篇 -- Charlee](http://blog.charlee.li/memcached-pdf/)
+* [Memcached全面剖析--PDF总结篇 -- Charlee Li](http://blog.charlee.li/memcached-pdf/)
 * [Memcached全面剖析](http://bert82503.iteye.com/blog/2118146)
 
 ## MySQL
