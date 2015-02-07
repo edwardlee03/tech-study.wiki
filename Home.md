@@ -1,6 +1,9 @@
 # 核心、新技术重要资料汇总
 * [Cassandra vs MongoDB vs CouchDB vs Redis vs Riak vs HBase vs Couchbase vs OrientDB vs Aerospike vs Neo4j vs Hypertable vs ElasticSearch vs Accumulo vs VoltDB vs Scalaris comparison](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
 
+## Redis
+* [Redis监控方案](http://blog.csdn.net/babydavic/article/details/8554893)
+
 ## Memcached
 * [Memcached全面剖析--PDF总结篇 -- Charlee Li](http://blog.charlee.li/memcached-pdf/)
 * [Memcached全面剖析](http://bert82503.iteye.com/blog/2118146)
