@@ -3,6 +3,7 @@
 
 ## 架构
 * [2010年的技术架构建议 -- Tim Yang](http://timyang.net/architecture/2010-tech-predictions/)
+* [Twitter架构图(cache篇) – Tim Yang](http://timyang.net/architecture/twitter-cache-architecture/)
 
 ## Redis
 * [Redis监控方案](http://blog.csdn.net/babydavic/article/details/8554893)
