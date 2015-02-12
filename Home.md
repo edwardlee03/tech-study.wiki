@@ -1,5 +1,7 @@
 # 核心、新技术重要资料汇总
-* [Cassandra vs MongoDB vs CouchDB vs Redis vs Riak vs HBase vs Couchbase vs OrientDB vs Aerospike vs Neo4j vs Hypertable vs ElasticSearch vs Accumulo vs VoltDB vs Scalaris comparison](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
+
+## 技术选型
+* [Redis vs Cassandra vs MongoDB vs ElasticSearch vs HBase vs CouchDB vs Accumulo vs Couchbase vs Scalaris vs VoltDB vs Aerospike vs Kyoto Tycoon comparison - Kristof Kovacs](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
 
 ## 架构
 * [2010年的技术架构建议 -- Tim Yang](http://timyang.net/architecture/2010-tech-predictions/)
