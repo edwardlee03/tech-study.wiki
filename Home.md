@@ -15,6 +15,7 @@
 
 ## 分布式缓存
 #### Redis
+* [为什么使用Redis及其产品定位 - 田琪](http://www.infoq.com/cn/articles/tq-why-choose-redis)
 * [Redis监控方案](http://blog.csdn.net/babydavic/article/details/8554893)
 
 #### Memcached
