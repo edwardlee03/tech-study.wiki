@@ -3,6 +3,7 @@
 ## 搜索资料技巧
 * [十大高明的Google搜索技巧 -- 月光博客](http://www.williamlong.info/archives/728.html)
 * [Google 网页搜索帮助中心](https://support.google.com/websearch/?hl=zh-Hans#topic=3081620)
+* [Xmarks - 发现最好的网站](http://www.xmarks.com/)
 
 ## 技术选型
 * [Redis vs Cassandra vs MongoDB vs ElasticSearch vs HBase vs CouchDB vs Accumulo vs Couchbase vs Scalaris vs VoltDB vs Aerospike vs Kyoto Tycoon comparison - Kristof Kovacs](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
