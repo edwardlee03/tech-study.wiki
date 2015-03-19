@@ -1,0 +1,4 @@
+## Nginx
+#### 长连接
+* [Nginx与Tomcat、Client之间请求的长连接配置不一致问题解决](http://bert82503.iteye.com/blog/2152613)
+* [“服务端长连接与客户端短连接引起Nginx产生大量"TIME_WAIT"状态的线程”的问题分析解决](http://bert82503.iteye.com/blog/2147899)
