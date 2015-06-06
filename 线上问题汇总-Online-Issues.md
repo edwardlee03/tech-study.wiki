@@ -9,4 +9,7 @@
 
 ## MVC
 #### MyBatis
-* [[安全] MyBatis如何防止SQL注入](http://bert82503.iteye.com/admin/blogs/2216402)
+* [[安全] MyBatis如何防止SQL注入](http://bert82503.iteye.com/blog/2216402)
+
+## MySQL
+* [“查询SQL过滤和排序条件涉及的表字段未创建索引”引起慢查询问题，优化后执行时间从70+s下降到0.01s以下](http://bert82503.iteye.com/blog/2212968)
