@@ -3,4 +3,5 @@
 * [[线上问题汇总 Online Issues|线上问题汇总 Online Issues]]
 
 ### 专业技能
+* [[Lua|Lua]]
 * [[Linux|Linux]]
