@@ -1,0 +1,1 @@
+1. [Lua (programming language) - Wikipedia (相关资料入口)](http://en.wikipedia.org/wiki/Lua_%28programming_language%29)
