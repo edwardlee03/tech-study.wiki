@@ -4,4 +4,5 @@
 
 ### 专业技能
 * [[Lua|Lua]]
+* [[MySQL|MySQL]]
 * [[Linux|Linux]]
