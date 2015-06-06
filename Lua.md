@@ -12,4 +12,4 @@
 12. [The LuaJIT Wiki](http://wiki.luajit.org/Home)
 
 ### [OpenResty](http://openresty.org/)
-1. [lua-nginx-module](https://github.com/openresty/lua-nginx-module)
+* [lua-nginx-module](https://github.com/openresty/lua-nginx-module)
