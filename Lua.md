@@ -11,5 +11,5 @@
 11. [Lua 5.1 Reference Manual](http://www.lua.org/manual/5.1/)
 12. [The LuaJIT Wiki](http://wiki.luajit.org/Home)
 
-### OpenResty
+### [OpenResty](http://openresty.org/)
 1. [lua-nginx-module](https://github.com/openresty/lua-nginx-module)
