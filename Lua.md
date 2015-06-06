@@ -10,6 +10,15 @@
 10. [Reference manuals - Lua](http://www.lua.org/manual/)
 11. [Lua 5.1 Reference Manual](http://www.lua.org/manual/5.1/)
 12. [The LuaJIT Wiki](http://wiki.luajit.org/Home)
+13. [lua-users.org](http://lua-users.org/)
+
+### [lua-users wiki](http://lua-users.org/wiki/) - 快速入门指南
+1. [Lua Directory](http://lua-users.org/wiki/LuaDirectory)
+2. [Learning Lua](http://lua-users.org/wiki/LearningLua)
+3. [Lua Tutorial](http://lua-users.org/wiki/LuaTutorial)
+4. [Sample Code](http://lua-users.org/wiki/SampleCode)
+5. [Lua Faq](http://lua-users.org/wiki/LuaFaq)
+6. [Optimisation Tips - lua-users wiki](http://lua-users.org/wiki/OptimisationTips)
 
 ### [OpenResty](http://openresty.org/)
 * [lua-nginx-module](https://github.com/openresty/lua-nginx-module)
