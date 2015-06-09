@@ -2,6 +2,7 @@
 * [SpringSide -- 江南白衣(肖桦, Calvin Xiao)](https://github.com/springside/springside4/wiki)
 
 ## 技术选型
+* [All Time Favorites (Architecture) -- HighScalability](http://highscalability.com/all-time-favorites/)
 * [Redis vs Cassandra vs MongoDB vs ElasticSearch vs HBase vs CouchDB vs Accumulo vs Couchbase vs Scalaris vs VoltDB vs Aerospike vs Kyoto Tycoon comparison -- Kristof Kovacs](http://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis)
 
 ## 架构
