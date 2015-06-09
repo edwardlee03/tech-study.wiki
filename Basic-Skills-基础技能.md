@@ -2,6 +2,8 @@
 * [十大高明的Google搜索技巧 -- 月光博客](http://www.williamlong.info/archives/728.html)
 * [Google 网页搜索帮助中心](https://support.google.com/websearch/?hl=zh-Hans#topic=3081620)
 * [Xmarks - 发现最好的网站](http://www.xmarks.com/)（【示例】[http://www.xmarks.com/suggest/site/www.highscalability.com](http://www.xmarks.com/suggest/site/www.highscalability.com)）
+* [Wikipedia - 自由的百科全书](http://www.wikipedia.org/)（寻找权威资料的入口）
+* [SlideShare - 上传、分享并发现内容](http://www.slideshare.net)
 
 ### 提问
 * [提问的智慧](http://www.beiww.com/doc/oss/smart-questions.html)
