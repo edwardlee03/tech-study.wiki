@@ -6,4 +6,6 @@
 #### [13 SQL Statement Syntax](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax.html)
 ##### [13.1 Data Definition Statements](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax-data-definition.html)
 ###### [13.1.7 ALTER TABLE - 修改“表的结构”](http://dev.mysql.com/doc/refman/5.6/en/alter-table.html)
-* [Storage, Performance, and Concurrency Considerations](http://dev.mysql.com/doc/refman/5.6/en/alter-table.html#idm139691361469248)
+* [Storage, Performance, and Concurrency Considerations - 存储、性能与并发考虑](http://dev.mysql.com/doc/refman/5.6/en/alter-table.html#idm139691361469248)（概述了“ALTER TABLE”的背后实现机制）
+* [Usage Notes - 使用注意事项](http://dev.mysql.com/doc/refman/5.6/en/alter-table.html#idm139691361367104)（请细读！）
+* [13.1.7.3 ALTER TABLE Examples - 示例](http://dev.mysql.com/doc/refman/5.6/en/alter-table-examples.html)
