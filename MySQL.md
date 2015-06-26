@@ -1,8 +1,14 @@
 * [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
 
+### 『参考资料』
+1. [MySQL - Wikipedia](https://en.wikipedia.org/wiki/MySQL)
+2. [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
+3. [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
+
 ### 『必读文章』
 * [Top 20+ MySQL Best Practices -- Burak Guzel](http://code.tutsplus.com/tutorials/top-20-mysql-best-practices--net-7855)
 * [Top 20+ MySQL最佳实践](http://bert82503.iteye.com/blog/2116423)
+* [[MySQL 5.6参考手册阅读笔记|MySQL 5.6参考手册阅读笔记]]
 
 ### 『FAQ系列』
 * [为何InnoDB表select count(*)很慢 -- 叶金荣(yejr)](http://imysql.com/2008_05_25_mysql_faq_innodb_count_so_slow)
