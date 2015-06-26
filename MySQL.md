@@ -14,6 +14,6 @@
 * [为何InnoDB表select count(*)很慢 -- 叶金荣(yejr)](http://imysql.com/2008_05_25_mysql_faq_innodb_count_so_slow)
 
 ### 『SQL调优』
-* [[调优利器|调优利器]]
+* [[SQL调优利器|SQL调优利器]]
 * [“查询SQL过滤和排序条件涉及的表字段未创建索引”引起慢查询问题，优化后执行时间从70+s下降到0.01s以下](http://bert82503.iteye.com/blog/2212968)
 * [InnoDB表如何更快得到count(*)结果 -- 叶金荣(yejr)](http://imysql.com/2008_06_24_speedup_innodb_count)
