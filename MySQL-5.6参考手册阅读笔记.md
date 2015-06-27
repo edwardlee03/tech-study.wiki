@@ -3,6 +3,9 @@
 #### [13 SQL Statement Syntax](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax.html)
 ##### [13.1 Data Definition Statements](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax-data-definition.html)
 > ###### [13.1.17 CREATE TABLE - 创建“表”](http://dev.mysql.com/doc/refman/5.6/en/create-table.html)
+ * [Physical Representation - 物理表示](http://dev.mysql.com/doc/refman/5.6/en/create-table.html#idm140240104597600)
+ * [Data Types and Attributes for Columns - 数据类型和列属性](http://dev.mysql.com/doc/refman/5.6/en/create-table.html#idm140240104572768)
+ * [Storage Engines - 存储引擎](http://dev.mysql.com/doc/refman/5.6/en/create-table.html#idm140240104278864)
 
 > ###### [13.1.7 ALTER TABLE - 修改“表的结构”](http://dev.mysql.com/doc/refman/5.6/en/alter-table.html)
  * [Storage, Performance, and Concurrency Considerations - 存储、性能与并发考虑](http://dev.mysql.com/doc/refman/5.6/en/alter-table.html#idm139691361469248)（概述了“ALTER TABLE”的背后实现机制）
