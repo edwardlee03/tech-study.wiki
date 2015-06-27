@@ -3,7 +3,7 @@
 ## [MySQL 5.6 Reference Manual](http://downloads.mysql.com/docs/refman-5.6-en.pdf)（请下载此PDF！！！）
 
 ### 入门
-#### 13 SQL Statement Syntax
+#### 13 SQL Statement Syntax - SQL语句语法
 ##### 13.1 Data Definition Statements - 数据定义语句
 > ###### 13.1.17 CREATE TABLE - 创建“表”
  * Physical Representation - 物理表示
@@ -25,6 +25,6 @@
  * InnoDB Tables（如何一次性地删除一张大表中的很多行数据）
 
 ### 进阶
-#### 8 Optimization（☆☆☆★★）
-##### 8.3 Optimization and Indexes
+#### 8 Optimization - 优化（☆☆☆★★）
+##### 8.3 Optimization and Indexes - 索引
 > ###### 8.3.2 Using Primary Keys - 使用“主键”（解释了“为什么每张表都需要创建一个单独的自动递增值的列作为主键使用”的原因）
