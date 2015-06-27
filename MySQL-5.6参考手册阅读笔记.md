@@ -1,7 +1,8 @@
 [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
 
-### [MySQL 5.6 Reference Manual](http://downloads.mysql.com/docs/refman-5.6-en.pdf)（请下载此PDF！！！）
+## [MySQL 5.6 Reference Manual](http://downloads.mysql.com/docs/refman-5.6-en.pdf)（请下载此PDF！！！）
 
+### 入门
 #### 13 SQL Statement Syntax
 ##### 13.1 Data Definition Statements - 数据定义语句
 > ###### 13.1.17 CREATE TABLE - 创建“表”
@@ -20,6 +21,7 @@
 > ###### 13.2.5 INSERT - 插入“新的行数据”
 > ###### 13.2.9 SELECT - 检索“行数据”
 
+### 进阶
 #### 8 Optimization（☆☆☆★★）
 ##### 8.3 Optimization and Indexes
 > ###### 8.3.2 Using Primary Keys - 使用“主键”（解释了“为什么每张表都需要创建一个单独的自动递增值的列作为主键使用”的原因）
