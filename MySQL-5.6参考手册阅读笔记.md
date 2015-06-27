@@ -1,7 +1,4 @@
 ### [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
-#### [8 Optimization](http://dev.mysql.com/doc/refman/5.6/en/optimization.html)
-##### [8.3 Optimization and Indexes](http://dev.mysql.com/doc/refman/5.6/en/optimization-indexes.html)
-> ###### [8.3.2 Using Primary Keys - 使用“主键”](http://dev.mysql.com/doc/refman/5.6/en/optimizing-primary-keys.html)（解释了“为什么每张表都需要创建一个单独的自动递增值的列作为主键使用”的原因）
 
 #### [13 SQL Statement Syntax](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax.html)
 ##### [13.1 Data Definition Statements](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax-data-definition.html)
@@ -11,3 +8,8 @@
  * [13.1.7.3 ALTER TABLE Examples - 示例](http://dev.mysql.com/doc/refman/5.6/en/alter-table-examples.html)
 
 > ###### [13.1.13 CREATE INDEX - 创建“索引”](http://dev.mysql.com/doc/refman/5.6/en/create-index.html)
+
+
+#### [8 Optimization](http://dev.mysql.com/doc/refman/5.6/en/optimization.html)
+##### [8.3 Optimization and Indexes](http://dev.mysql.com/doc/refman/5.6/en/optimization-indexes.html)
+> ###### [8.3.2 Using Primary Keys - 使用“主键”](http://dev.mysql.com/doc/refman/5.6/en/optimizing-primary-keys.html)（解释了“为什么每张表都需要创建一个单独的自动递增值的列作为主键使用”的原因）
