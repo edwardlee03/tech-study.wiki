@@ -1,7 +1,7 @@
 ### [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
 
 #### [13 SQL Statement Syntax](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax.html)
-##### [13.1 Data Definition Statements](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax-data-definition.html)
+##### [13.1 Data Definition Statements - 数据定义语句](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax-data-definition.html)
 > ###### [13.1.17 CREATE TABLE - 创建“表”](http://dev.mysql.com/doc/refman/5.6/en/create-table.html)
  * [Physical Representation - 物理表示](http://dev.mysql.com/doc/refman/5.6/en/create-table.html#idm140240104597600)
  * [Data Types and Attributes for Columns - 数据类型和列属性](http://dev.mysql.com/doc/refman/5.6/en/create-table.html#idm140240104572768)
@@ -14,6 +14,9 @@
 
 > ###### [13.1.13 CREATE INDEX - 创建“索引”](http://dev.mysql.com/doc/refman/5.6/en/create-index.html)
 
+##### [13.2 Data Manipulation Statements - 数据操作语句](http://dev.mysql.com/doc/refman/5.6/en/sql-syntax-data-manipulation.html)
+> ###### [13.2.5 INSERT - 插入“新的行数据”](http://dev.mysql.com/doc/refman/5.6/en/insert.html)
+> ###### [13.2.9 SELECT - 检索“行数据”](http://dev.mysql.com/doc/refman/5.6/en/select.html)
 
 #### [8 Optimization](http://dev.mysql.com/doc/refman/5.6/en/optimization.html)（☆☆☆★★）
 ##### [8.3 Optimization and Indexes](http://dev.mysql.com/doc/refman/5.6/en/optimization-indexes.html)
