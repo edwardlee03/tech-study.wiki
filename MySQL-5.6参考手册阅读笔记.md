@@ -9,3 +9,4 @@
 * [Storage, Performance, and Concurrency Considerations - 存储、性能与并发考虑](http://dev.mysql.com/doc/refman/5.6/en/alter-table.html#idm139691361469248)（概述了“ALTER TABLE”的背后实现机制）
 * [Usage Notes - 使用注意事项](http://dev.mysql.com/doc/refman/5.6/en/alter-table.html#idm139691361367104)（请细读！）
 * [13.1.7.3 ALTER TABLE Examples - 示例](http://dev.mysql.com/doc/refman/5.6/en/alter-table-examples.html)
+###### [13.1.13 CREATE INDEX - 创建“索引”](http://dev.mysql.com/doc/refman/5.6/en/create-index.html)
