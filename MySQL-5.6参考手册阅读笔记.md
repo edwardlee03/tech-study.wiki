@@ -3,7 +3,10 @@
 ## [MySQL 5.6 Reference Manual](http://downloads.mysql.com/docs/refman-5.6-en.pdf)（请下载此PDF！！！）
 
 ### 入门
-#### 2 Installing and Upgrading MySQL - 安装和升级MySQL
+#### 2 Installing and Upgrading MySQL - 安装和升级MySQL（请细读！！！）
+##### 2.1 General Installation Guidance - 通用安装指南
+> ###### 2.1.1 Which MySQL Version and Distribution to Install - 安装MySQL哪个版本和发布包（GA版本，也称为生产或稳定版，是为了用于生产。我们推荐使用最新的GA版本！）
+
 ##### 2.10 Postinstallation Setup and Testing - 安装后的设置和测试
 > ###### 2.10.2 Starting the Server - 启动服务器
 > ###### 2.10.3 Testing the Server - 测试服务器
