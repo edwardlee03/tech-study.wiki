@@ -11,6 +11,8 @@
 
 > ###### 2.1.2 How to Get MySQL - 怎样获得MySQL
 > ###### 2.1.3 Verifying Package Integrity Using MD5 Checksums or GnuPG - 使用MD5校验码或GnuPG来验证软件包的完整性
+> ###### 2.1.4 Installation Layouts 安装文件的布局
+ * Table 2.3, “MySQL Installation Layout for Generic Unix/Linux Binary Package”
 
 ##### 2.10 Postinstallation Setup and Testing - 安装后的设置和测试
 > ###### 2.10.2 Starting the Server - 启动服务器
