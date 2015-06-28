@@ -1,7 +1,9 @@
-[MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
+[MySQL Reference Manuals](http://dev.mysql.com/doc/)
+
+[MySQL Documentation Archive](http://dev.mysql.com/doc/index-archive.html)（包括 [5.1参考手册中文版](http://downloads.mysql.com/docs/refman-5.1-zh.html-chapter.zip)）
 
 ## [MySQL 5.6 Reference Manual](http://downloads.mysql.com/docs/refman-5.6-en.pdf)（请下载此PDF！！！）
-#### Abstract - 引用手册摘要（快速功能导航）（先到这里瞧瞧吧，有惊喜哦！！！）
+#### Abstract - 主题指南（先来这里瞧瞧吧，有惊喜哦！！！）
 
 ### 入门
 #### 2 Installing and Upgrading MySQL - 安装和升级MySQL（请细读！！！）
