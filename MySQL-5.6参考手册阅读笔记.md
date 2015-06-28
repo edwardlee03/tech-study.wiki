@@ -3,8 +3,16 @@
 ## [MySQL 5.6 Reference Manual](http://downloads.mysql.com/docs/refman-5.6-en.pdf)（请下载此PDF！！！）
 
 ### 入门
+#### 2 Installing and Upgrading MySQL - 安装和升级MySQL
+##### 2.10 Postinstallation Setup and Testing - 安装后的设置和测试
+> ###### 2.10.2 Starting the Server - 启动服务器
+> ###### 2.10.3 Testing the Server - 测试服务器
+> ###### 2.10.4 Securing the Initial MySQL Accounts - 安全的初始MySQL账户
+> ###### 2.10.5 Starting and Stopping MySQL Automatically - 自动启动和停止MySQL
+
 #### 13 SQL Statement Syntax - SQL语句语法
 ##### 13.1 Data Definition Statements - 数据定义语句
+> ###### 13.1.10 CREATE DATABASE - 创建“数据库”
 > ###### 13.1.17 CREATE TABLE - 创建“表”
  * Physical Representation - 物理表示
  * Data Types and Attributes for Columns - 数据类型和列属性
