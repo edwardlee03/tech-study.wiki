@@ -7,6 +7,10 @@
 ##### 2.1 General Installation Guidance - 通用安装指南
 > ###### 2.1.1 Which MySQL Version and Distribution to Install - 安装MySQL哪个版本和发布包
  * GA版本，也称为生产或稳定版，是为了用于生产。我们推荐使用最新的GA版本！
+ * 对于大多数使用情况，二进制的发布包是正确的选择。
+
+> ###### 2.1.2 How to Get MySQL - 怎样获得MySQL
+> ###### 2.1.3 Verifying Package Integrity Using MD5 Checksums or GnuPG - 使用MD5校验码或GnuPG来验证软件包的完整性
 
 ##### 2.10 Postinstallation Setup and Testing - 安装后的设置和测试
 > ###### 2.10.2 Starting the Server - 启动服务器
