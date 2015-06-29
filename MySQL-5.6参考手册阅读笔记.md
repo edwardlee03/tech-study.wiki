@@ -24,7 +24,31 @@
 > ###### 2.10.5 Starting and Stopping MySQL Automatically - 自动启动和停止MySQL
 
 #### 4 MySQL Programs - MySQL程序
- * 本章对“MySQL命令行程序”进行了简要概述
+##### 4.1 Overview of MySQL Programs - “MySQL命令行程序”概述
+> ###### 服务器
+ * mysqld - MySQL服务器、SQL守护进程
+ * mysqld_safe - “服务器”启动脚本
+
+> ###### 设置操作执行程序
+ * mysql_install_db - 初始化“MySQL数据目录”，创建“数据库”并使用默认的权限来初始化其“授权表”，同时设置“InnoDB的系统表空间”
+ * mysql_upgrade - 检查并升级“MySQL表”
+
+> ###### 客户端程序
+ * mysql - 用于交互式地输入“SQL语句”或从一个文件中以批处理模式执行它们
+ * mysqladmin - 执行“管理操作”的客户端（例如，创建或删除“数据库”、重新加载“授权表”、将“表数据”刷到磁盘、重新打开“日志文件”，也可用于检索“服务器”的版本号、进程和状态信息）
+ * mysqlcheck - “表维护”客户端，用于检查、修复、分析和优化“表”
+ * mysqldump - “数据库备份”程序，转储“一个数据库”到“一个文件”
+ * mysqlimport - “数据导入”程序，导入“文本文件”到“各自的表”
+ * mysqlslap - “负载模拟”客户端，被设计用来模拟“MySQL服务器的客户端负载”并报告各阶段的耗时情况
+
+> ###### 管理和实用程序
+ * mysqlaccess - 检查“主机名、用户名和数据库的组合”的访问权限
+ * mysqlbinlog - 读取“二进制日志文件”中的“执行语句”（保存在二进制日志文件中的“执行语句日志”可用来帮助“从崩溃中恢复”）
+ * mysqldumpslow - 读取和概述了“慢查询日志”的内容
+ * mysql_setpermission - 用于交互式地设置“授权表”中的“权限”
+
+> ###### 其他实用工具
+ * perror - 显示“系统或MySQL错误码”的含义
 
 #### 13 SQL Statement Syntax - SQL语句语法
 ##### 13.1 Data Definition Statements - 数据定义语句
