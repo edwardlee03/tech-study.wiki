@@ -23,6 +23,9 @@
 > ###### 2.10.4 Securing the Initial MySQL Accounts - 安全的“初始MySQL账户”
 > ###### 2.10.5 Starting and Stopping MySQL Automatically - 自动启动和停止MySQL
 
+#### 4 MySQL Programs - MySQL程序
+ * 本章对“MySQL命令行程序”进行了简要概述
+
 #### 13 SQL Statement Syntax - SQL语句语法
 ##### 13.1 Data Definition Statements - 数据定义语句
 > ###### 13.1.10 CREATE DATABASE - 创建“数据库”
