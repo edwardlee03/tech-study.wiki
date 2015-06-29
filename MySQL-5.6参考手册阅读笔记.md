@@ -18,9 +18,9 @@
  * Table 2.3, “MySQL Installation Layout for Generic Unix/Linux Binary Package”
 
 ##### 2.10 Postinstallation Setup and Testing - 安装后的设置和测试
-> ###### 2.10.2 Starting the Server - 启动服务器
-> ###### 2.10.3 Testing the Server - 测试服务器
-> ###### 2.10.4 Securing the Initial MySQL Accounts - 安全的初始MySQL账户
+> ###### 2.10.2 Starting the Server - 启动“服务器”
+> ###### 2.10.3 Testing the Server - 测试“服务器”
+> ###### 2.10.4 Securing the Initial MySQL Accounts - 安全的“初始MySQL账户”
 > ###### 2.10.5 Starting and Stopping MySQL Automatically - 自动启动和停止MySQL
 
 #### 13 SQL Statement Syntax - SQL语句语法
