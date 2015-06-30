@@ -7,7 +7,7 @@
 
 ### 入门
 #### 2 Installing and Upgrading MySQL - 安装和升级MySQL（请细读！！！）
-##### 2.1 General Installation Guidance - 通用安装指南
+##### 2.1 General Installation Guidance - 一般安装指南
 > ###### 2.1.1 Which MySQL Version and Distribution to Install - 安装MySQL哪个版本和发布包
  * GA版本，也称为生产或稳定版，是为了用于生产。我们推荐使用最新的GA版本！
  * 对于大多数使用情况，二进制的发布包是正确的选择。
