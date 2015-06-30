@@ -56,6 +56,7 @@
 ##### 4.5 MySQL Client Programs - MySQL客户端程序
 > ###### 4.5.1 mysql — The MySQL Command-Line Tool - MySQL命令行工具
  * 4.5.1.2 mysql Commands - mysql命令列表
+ * 4.5.1.4 mysql Server-Side Help - mysql服务端参考手册搜索帮助
  * 4.5.1.6 mysql Tips - mysql小技巧，包括“输入行”编译、UTF-8支持、垂直显示“查询结果”、使用“安全更新”选项、禁用“mysql的自动重新连接”（帮助您更高效地使用MySQL——☆☆☆★★）
 
 #### 13 SQL Statement Syntax - SQL语句语法
