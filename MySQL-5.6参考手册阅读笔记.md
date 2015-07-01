@@ -83,9 +83,67 @@
 
 ### 进阶
 #### 8 Optimization - 优化（☆☆☆★★）
+##### 8.1 Optimization Overview - 优化概述
+ * 数据库级别优化、硬件级别优化
+
+##### 8.2 Optimizing SQL Statements - 优化SQL语句
+> ###### 8.2.1 Optimizing SELECT Statements - 优化SELECT查询语句
+> ###### 8.2.2 Optimizing DML Statements - 优化DML更新语句
+
 ##### 8.3 Optimization and Indexes - 索引优化
- * 提高SELECT操作性能的最好办法是对“查询测试中的若干列”创建“索引”
+ * 提高SELECT操作性能的最好办法是对“查询测试中涉及到的若干列”创建“索引”
  * 你必须使用可优化的“索引集”来找到“实现快速查询的正确平衡点”
 
 > ###### 8.3.1 How MySQL Uses Indexes - MySQL如何使用索引
 > ###### 8.3.2 Using Primary Keys - 使用“主键”（解释了“为什么每张表都需要创建一个单独的自动递增值的列作为主键使用”的原因）
+> ###### 8.3.5 Multiple-Column Indexes - 多列索引
+> ###### 8.3.6 Verifying Index Usage - 验证索引的使用
+ * 请务必检查所有的查询是否真正使用了“索引”！！！
+
+> ###### 8.3.8 Comparison of B-Tree and Hash Indexes - B树索引和哈希索引的比较
+
+##### 8.4 Optimizing Database Structure - 优化数据库结构
+> ###### 8.4.1 Optimizing Data Size - 优化数据大小
+> ###### 8.4.2 Optimizing MySQL Data Types - 优化MySQL数据类型
+
+##### 8.5 Optimizing for InnoDB Tables - 优化InnoDB表
+> ###### 8.5.1 Optimizing Storage Layout for InnoDB Tables - 优化“表的存储布局”
+> ###### 8.5.2 Optimizing InnoDB Transaction Management - 优化“事务管理”
+> ###### 8.5.3 Optimizing InnoDB Read-Only Transactions - 优化“只读事务”
+> ###### 8.5.4 Optimizing InnoDB Logging - 优化“日志记录”
+> ###### 8.5.5 Bulk Data Loading for InnoDB Tables - 批量加载“表的数据”
+> ###### 8.5.6 Optimizing InnoDB Queries - 优化“查询”
+> ###### 8.5.8 Optimizing InnoDB Disk I/O - 优化“磁盘I/O”
+> ###### 8.5.9 Optimizing InnoDB Configuration Variables - 优化配置变量
+
+##### 8.6 Optimizing for MyISAM Tables - 优化MyISAM表
+
+##### 8.8 Understanding the Query Execution Plan - 了解“查询执行计划（EXPLAIN计划）”
+> ###### 8.8.1 Optimizing Queries with EXPLAIN - 使用“EXPLAIN”来优化查询
+> ###### 8.8.2 EXPLAIN Output Format - EXPLAIN输出格式
+ * Output Columns - 输出列
+ * Join Types - 联接类型
+ * Extra Information - 附加信息
+ * Output Interpretation - 输出解读
+
+> ###### 8.8.4 Estimating Query Performance - 评估“查询性能”
+> ###### 8.8.5 Controlling the Query Optimizer - 控制“查询优化器”
+
+##### 8.9 Buffering and Caching - 缓冲区和缓存
+
+##### 8.10 Optimizing Locking Operations - 优化“锁定操作”
+> ###### 8.10.1 Internal Locking Methods - 内部锁定方法
+ * Row-Level Locking - “行级别”锁定
+ * Table-Level Locking - “表级别”锁定
+
+> ###### 8.10.2 Table Locking Issues - 表锁定问题
+
+##### 8.11 Optimizing the MySQL Server - 优化“MySQL服务器”
+> ###### 8.11.1 System Factors and Startup Parameter Tuning - “系统因素和启动参数”调节
+> ###### 8.11.2 Tuning Server Parameters - 调节“服务器参数”
+> ###### 8.11.3 Optimizing Disk I/O - 优化“磁盘I/O”
+> ###### 8.11.4 Optimizing Memory Use - 优化“内存使用”
+> ###### 8.11.5 Optimizing Network Use - 优化“网络使用”
+> ###### 8.11.6 The Thread Pool Plugin - “线程池”插件
+
+##### 8.12 Measuring Performance (Benchmarking) - 测量性能（基准测试）
