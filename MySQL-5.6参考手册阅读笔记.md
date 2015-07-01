@@ -81,6 +81,10 @@
 > ###### 13.2.2 DELETE - 删除“匹配的行数据”
  * InnoDB Tables（如何一次性地删除一张大表中的很多行数据）
 
+#### 14 The InnoDB Storage Engine - InnoDB存储引擎
+
+#### 15 Alternative Storage Engines - 其他可选的存储引擎
+
 ### 进阶
 #### 8 Optimization - 优化（☆☆☆★★）
 ##### 8.1 Optimization Overview - 优化概述
