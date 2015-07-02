@@ -1,16 +1,16 @@
 ##### 1. 获取“表结构信息”
 ```MySQL
+{DESCRIBE | DESC}
+	tbl_name [col_name | wild]
+
 SHOW [FULL] COLUMNS {FROM | IN} tbl_name [{FROM | IN} db_name]
 	[LIKE 'pattern' | WHERE expr]
-
-{EXPLAIN | DESCRIBE | DESC}
-	tbl_name [col_name | wild]
 ```
 示例：
 ```MySQL
-SHOW COLUMNS FROM tbl_name IN db_name
-
 DESC tbl_name
+
+SHOW COLUMNS FROM tbl_name IN db_name
 ```
 
 ##### 2. 获取“表的索引信息”
