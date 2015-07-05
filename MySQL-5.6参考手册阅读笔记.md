@@ -24,18 +24,18 @@
 > ###### 2.10.5 Starting and Stopping MySQL Automatically - 自动启动和停止MySQL
 
 #### 3 Tutorial - 教程
- * 本章提供了一个介绍MySQL的教程，通过展示“如何使用mysql客户端程序来创建和使用一个简单的数据库”。
+>  * 本章提供了一个介绍MySQL的教程，通过展示“如何使用mysql客户端程序来创建和使用一个简单的数据库”。
 
 ##### 3.1 Connecting to and Disconnecting from the Server - 连接与断开“服务器”
 ##### 3.2 Entering Queries - 输入“查询命令”
- * 本节介绍了输入“命令”的基本原则，你可以尝试使用几个查询来熟悉“MySQL是如何工作的”。
+>  * 本节介绍了输入“命令”的基本原则，你可以尝试使用几个查询来熟悉“MySQL是如何工作的”。
  * mysql终端各提示符及其含义
 
 ##### 3.3 Creating and Using a Database - 创建并使用“数据库”
- * 3.3.1 Creating and Selecting a Database - 创建并选择“数据库”
- * 3.3.2 Creating a Table - 创建“表”
- * 3.3.3 Loading Data into a Table - 将“数据”加载到“表”中
- * 3.3.4 Retrieving Information from a Table - 从“表”中检索信息
+> ###### 3.3.1 Creating and Selecting a Database - 创建并选择“数据库”
+> ###### 3.3.2 Creating a Table - 创建“表”
+> ###### 3.3.3 Loading Data into a Table - 将“数据”加载到“表”中
+> ###### 3.3.4 Retrieving Information from a Table - 从“表”中检索信息
 
 ##### 3.4 Getting Information About Databases and Tables - 获取“数据库和表”有关的信息
 ##### 3.5 Using mysql in Batch Mode - 在“批处理模式”下使用mysql
