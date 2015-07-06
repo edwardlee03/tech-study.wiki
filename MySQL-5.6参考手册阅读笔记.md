@@ -68,7 +68,13 @@
 > ###### 其他实用工具
  * perror - 显示“系统或MySQL错误码”的含义
 
-##### 4.2 Using MySQL Programs - 使用MySQL程序
+##### 4.2 Using MySQL Programs - 使用“MySQL程序”
+> ###### 4.2.1 Invoking MySQL Programs - 调用“MySQL程序”
+ * 最经常使用的选项是指定连接参数的--host（-h）、--user（-u）和--password（-p）
+
+> ###### 4.2.2 Connecting to the MySQL Server - 连接到“MySQL服务器”
+> ###### 4.2.3 Specifying Program Options - 指定程序选项
+> ###### 4.2.6 Using Option Files - 使用“选项文件”（Unix, Linux）
 > ###### 4.2.10 Setting Environment Variables - 设置环境变量
 
 ##### 4.5 MySQL Client Programs - MySQL客户端程序
