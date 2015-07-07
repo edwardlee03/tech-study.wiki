@@ -109,6 +109,16 @@
 
 #### 15 Alternative Storage Engines - 其他可选的存储引擎
 
+#### 5 MySQL Server Administration - “MySQL服务器”管理
+>  * 本章提供“MySQL服务器概述”，并覆盖“服务器管理”。
+
+##### 5.1 The MySQL Server - MySQL服务器
+> ###### 5.1.2 Server Configuration Defaults - 服务器默认配置
+> ###### 5.1.6 Server Status Variables - 服务器状态变量
+> ###### 5.1.12 The Shutdown Process - 关闭过程
+
+##### 5.2 MySQL Server Logs - MySQL服务器日志
+
 ### 进阶
 #### 8 Optimization - 优化（☆☆☆★★）
 ##### 8.1 Optimization Overview - 优化概述
