@@ -23,6 +23,12 @@
 > ###### 2.10.4 Securing the Initial MySQL Accounts - 安全的“初始MySQL账户”
 > ###### 2.10.5 Starting and Stopping MySQL Automatically - 自动启动和停止MySQL
 
+#### 10 Globalization - 全局设置
+##### 10.1 Character Set Support - “字符集”支持
+> ###### 10.1.3 Specifying Character Sets and Collations - 指定服务器的“字符集和排序规则”
+> ###### 10.1.4 Connection Character Sets and Collations - 连接字符串和排序规则
+> ###### 10.1.5 Configuring the Character Set and Collation for Applications - 配置应用的“字符集和排序规则”
+
 #### 3 Tutorial - 教程
 >  * 本章提供了一个介绍MySQL的教程，通过展示“如何使用mysql客户端程序来创建和使用一个简单的数据库”。
 
