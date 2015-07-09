@@ -142,6 +142,7 @@
 
 ##### 5.1 The MySQL Server - MySQL服务器
 > ###### 5.1.2 Server Configuration Defaults - 服务器默认配置
+> ###### 5.1.4 Server System Variables - 服务器系统变量
 > ###### 5.1.6 Server Status Variables - 服务器状态变量
 > ###### 5.1.12 The Shutdown Process - 关闭过程
 
