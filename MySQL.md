@@ -21,3 +21,7 @@
 * [[SQL调优利器|SQL调优利器]]
 * [“查询SQL过滤和排序条件涉及的表字段未创建索引”引起慢查询问题，优化后执行时间从70+s下降到0.01s以下](http://bert82503.iteye.com/blog/2212968)
 * [InnoDB表如何更快得到count(*)结果 -- 叶金荣(yejr)](http://imysql.com/2008_06_24_speedup_innodb_count)
+
+### 『MySQL优化』
+* [比较全面的MySQL优化参考（上篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/24/mysql-optimization-reference-1.shtml)
+* [比较全面的MySQL优化参考（下篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/29/mysql-optimization-reference-2.shtml)
