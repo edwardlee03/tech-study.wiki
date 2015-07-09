@@ -111,6 +111,28 @@
 > ###### 13.2.2 DELETE - 删除“匹配的行数据”
  * InnoDB Tables（如何一次性地删除一张大表中的很多行数据）
 
+##### 13.7 Database Administration Statements - 数据库管理语句
+> ###### 13.7.5 SHOW - 提供“数据库、表、列、服务器状态”的相关信息
+ * 13.7.5.6 SHOW COLUMNS - 显示“给定表的列信息”
+ * 13.7.5.8 SHOW CREATE DATABASE - 显示“创建数据库的语句”
+ * 13.7.5.12 SHOW CREATE TABLE - 显示“创建表的语句”
+ * 13.7.5.15 SHOW DATABASES - 列出“在当前服务器上的所有数据库”
+ * 13.7.5.17 SHOW ENGINES - 显示“存储引擎的状态信息”
+ * 13.7.5.23 SHOW INDEX - 返回“表的索引信息”
+ * 13.7.5.24 SHOW MASTER STATUS - 提供“主服务器的二进制日志文件的状态信息”
+ * 13.7.5.30 SHOW PROCESSLIST - 显示“哪个线程正在运行”
+ * 13.7.5.35 SHOW SLAVE STATUS - 提供“从服务器线程的基本参数状态信息”
+ * 13.7.5.36 SHOW STATUS - 提供“服务器状态信息”
+ * 13.7.5.37 SHOW TABLE STATUS - 显示“表的状态信息”
+ * 13.7.5.40 SHOW VARIABLES - 显示“系统变量的值”
+
+##### 13.8 MySQL Utility Statements - 辅助工具语句
+> ###### 13.8.2 EXPLAIN - 获取“查询执行计划”
+ * DESCRIBE: Obtaining Table Structure Information - 获取“表结构信息”
+ * EXPLAIN: Obtaining Execution Plan Information - 获取“执行计划信息”
+
+> ###### 13.8.4 USE - 变更“当前数据库”
+
 #### 14 The InnoDB Storage Engine - InnoDB存储引擎
 
 #### 15 Alternative Storage Engines - 其他可选的存储引擎
