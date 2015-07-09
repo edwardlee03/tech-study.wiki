@@ -13,7 +13,9 @@
 ### 『FAQ系列』
 * [为什么InnoDB表要建议用自增列做主键 -- 叶金荣(yejr)](http://imysql.com/2014/09/14/mysql-faq-why-innodb-table-using-autoinc-int-as-pk.shtml)
 * [为何InnoDB表select count(*)很慢 -- 叶金荣(yejr)](http://imysql.com/2008_05_25_mysql_faq_innodb_count_so_slow)
+* [线上环境到底要不要开启query cache -- 叶金荣(yejr)](http://imysql.com/2014/09/05/mysql-faq-why-close-query-cache.shtml)
 * [EXPLAIN结果中哪些信息要引起关注 -- 叶金荣(yejr)](http://imysql.com/2015/06/14/mysql-faq-what-important-information-in-explain.shtml)
+* [MySQL复制中slave延迟监控 -- 叶金荣(yejr)](http://imysql.com/2014/08/30/mysql-faq-howto-monitor-slave-lag.shtml)
 
 ### 『SQL调优』
 * [[SQL调优利器|SQL调优利器]]
