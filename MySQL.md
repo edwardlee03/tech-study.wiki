@@ -6,9 +6,9 @@
 3. [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
 
 ### 『必读文章』
+* [[MySQL 5.6参考手册阅读笔记|MySQL 5.6参考手册阅读笔记]]
 * [Top 20+ MySQL Best Practices -- Burak Guzel](http://code.tutsplus.com/tutorials/top-20-mysql-best-practices--net-7855)
 * [Top 20+ MySQL最佳实践](http://bert82503.iteye.com/blog/2116423)
-* [[MySQL 5.6参考手册阅读笔记|MySQL 5.6参考手册阅读笔记]]
 * [MySQL出了门，Percona在左，MariaDB在右 -- 叶金荣(yejr)](http://imysql.com/2015/03/19/mysql-percona-mariadb-which-is-your-choosen.shtml)
 
 ### 『FAQ系列』
