@@ -28,3 +28,4 @@
 ### 『MySQL优化』
 * [比较全面的MySQL优化参考（上篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/24/mysql-optimization-reference-1.shtml)
 * [比较全面的MySQL优化参考（下篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/29/mysql-optimization-reference-2.shtml)
+* [SAS vs SSD各种模式下MySQL TPCC OLTP对比测试结果 -- 叶金荣(yejr)](http://imysql.cn/2012/09/11/sas-vs-ssd-mysql-tpcc-oltp-benchmark.html)
