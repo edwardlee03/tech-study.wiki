@@ -47,4 +47,4 @@ EXPLAIN SELECT tt.TicketNumber, tt.TimeIn,
 		AND tt.ClientID = do.CUSTNMBR;
 ```
 
-完整的示例可查看《MySQL参考手册》的“8.8.2 EXPLAIN Output Format - EXPLAIN输出格式”小节的“Output Interpretation - 输出解读”的内容
+完整的示例可查阅《MySQL参考手册》的“8.8.2 EXPLAIN Output Format - EXPLAIN输出格式”小节的“Output Interpretation - 输出解读”的内容
