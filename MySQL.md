@@ -1,3 +1,5 @@
+MySQL, the most popular Open Source SQL database management system.
+
 ### 『参考资料』
 1. [MySQL - Wikipedia](https://en.wikipedia.org/wiki/MySQL) (相关资料入口)
 2. [MySQL at DMOZ](https://www.dmoz.org//Computers/Software/Databases/MySQL/)
