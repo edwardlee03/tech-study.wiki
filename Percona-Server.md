@@ -23,7 +23,7 @@ Percona Server is an enhanced, drop-in replacement for MySQL.
 ### 『必读文章』
 * [Feature Comparison](https://www.percona.com/software/percona-server/feature-comparison)
 * [MySQL Case Studies by Percona](https://www.percona.com/resources/mysql-case-studies)
-* [Frequently Asked Questions about Percona Server](https://www.percona.com/software/percona-server/faq)
+* [Frequently Asked Questions (FAQ) about Percona Server](https://www.percona.com/software/percona-server/faq)
 
 ### 『Tools』
 * [Percona Tools for MySQL](https://www.percona.com/resources/percona-tools-for-mysql)
