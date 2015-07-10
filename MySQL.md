@@ -1,12 +1,16 @@
 ### 『参考资料』
 1. [MySQL - Wikipedia](https://en.wikipedia.org/wiki/MySQL) (相关资料入口)
 2. [MySQL at DMOZ](https://www.dmoz.org//Computers/Software/Databases/MySQL/)
-2. [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
-3. [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
-4. [MariaDB - An enhanced, drop-in replacement for MySQL](https://mariadb.org/)
+3. [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
+4. [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
 
 ### 『技术er』
 * [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
+
+### 『Forks』
+* [[MariaDB|MariaDB]]
+* [[Percona Server|Percona Server]]
+* [[WebScaleSQL|WebScaleSQL]]
 
 ### 『必读文章』
 * [[MySQL 5.6参考手册阅读笔记|MySQL 5.6参考手册阅读笔记]]
