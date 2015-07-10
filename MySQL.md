@@ -1,5 +1,6 @@
 ### 『参考资料』
 1. [MySQL - Wikipedia](https://en.wikipedia.org/wiki/MySQL) (相关资料入口)
+2. [MySQL at DMOZ](https://www.dmoz.org//Computers/Software/Databases/MySQL/)
 2. [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
 3. [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
 
