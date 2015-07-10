@@ -3,6 +3,7 @@
 2. [MySQL at DMOZ](https://www.dmoz.org//Computers/Software/Databases/MySQL/)
 2. [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
 3. [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
+4. [MariaDB - An enhanced, drop-in replacement for MySQL](https://mariadb.org/)
 
 ### 『技术er』
 * [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
