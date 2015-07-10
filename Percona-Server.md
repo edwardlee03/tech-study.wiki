@@ -4,10 +4,12 @@ Percona Server is an enhanced, drop-in replacement for MySQL.
 1. [Percona - Wikipedia](https://en.wikipedia.org/wiki/Percona) (相关资料入口)
 2. [Percona Server - Wikipedia](https://en.wikipedia.org/wiki/Percona_Server) (相关资料入口)
 3. [Percona - MySQL Performance with Support, Managed Services and Consulting Services](https://www.percona.com/)
-4. [Percona Server– An enhanced, drop-in MySQL Replacement](https://www.percona.com/software/percona-server)
-5. [MySQL Consulting Services by Percona](https://www.percona.com/services/mysql-consulting)
-6. [Percona MySQL Resources to Help the Community Get the Most Out of MySQL](https://www.percona.com/resources)
-7. [MySQL Performance Blog - Percona's MySQL & InnoDB performance and scalability blog](https://www.percona.com/blog/)
+4. [Percona Server – An enhanced, drop-in MySQL Replacement](https://www.percona.com/software/percona-server)
+5. [Percona Server - GitHub](https://github.com/percona/percona-server)
+6. [Documentation](https://www.percona.com/doc/percona-server/)
+7. [MySQL Consulting Services by Percona](https://www.percona.com/services/mysql-consulting)
+8. [Percona MySQL Resources to Help the Community Get the Most Out of MySQL](https://www.percona.com/resources)
+9. [MySQL Performance Blog - Percona's MySQL & InnoDB performance and scalability blog](https://www.percona.com/blog/)
 
 ### 『产品升级』
 * [MySQL Tools & Management Software to Perform System Tasks by Percona](https://www.percona.com/software/percona-toolkit)
