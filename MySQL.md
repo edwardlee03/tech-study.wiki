@@ -1,9 +1,10 @@
-* [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
-
 ### 『参考资料』
-1. [MySQL - Wikipedia](https://en.wikipedia.org/wiki/MySQL)
+1. [MySQL - Wikipedia](https://en.wikipedia.org/wiki/MySQL) (相关资料入口)
 2. [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
 3. [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
+
+### 『技术er』
+* [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
 
 ### 『必读文章』
 * [[MySQL 5.6参考手册阅读笔记|MySQL 5.6参考手册阅读笔记]]
