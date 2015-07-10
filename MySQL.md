@@ -8,6 +8,7 @@ MySQL, the most popular Open Source SQL database management system.
 
 ### 『技术er』
 * [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
+* [MySQL Performance Blog: Percona's MySQL & InnoDB performance and scalability blog](http://www.percona.com/blog/)
 
 ### 『Forks』
 * [[MariaDB|MariaDB]]
