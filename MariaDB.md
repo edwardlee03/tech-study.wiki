@@ -4,9 +4,10 @@ MariaDB is an enhanced, drop-in replacement for MySQL.
 1. [MariaDB - Wikipedia](https://en.wikipedia.org/wiki/MariaDB) (相关资料入口)
 2. [MariaDB](https://mariadb.com/)
 3. [MariaDB Foundation](https://mariadb.org/)
-4. [MariaDB Knowledge Base](https://mariadb.com/kb/en/)
-5. [MariaDB Documentation](https://mariadb.com/kb/en/mariadb/documentation/)
-6. [SQL-99 Complete, Really](https://mariadb.com/kb/en/sql-99/)
+4. [MariaDB server - GitHub](https://github.com/MariaDB/server)
+5. [MariaDB Knowledge Base](https://mariadb.com/kb/en/)
+6. [MariaDB Documentation](https://mariadb.com/kb/en/mariadb/documentation/)
+7. [SQL-99 Complete, Really](https://mariadb.com/kb/en/sql-99/)
 
 ### 『产品升级』
 * [MariaDB MaxScale - Scalablility, High Availability and Security](https://mariadb.com/products/mariadb-maxscale)
