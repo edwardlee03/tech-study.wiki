@@ -22,6 +22,7 @@ MariaDB is an enhanced, drop-in replacement for MySQL.
 * [MariaDB versus MySQL - Features](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-features/)
 * [MariaDB versus MySQL - Compatibility](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-compatibility/)
 * [MariaDB Case Studies - 成功案例探究](https://mariadb.com/kb/en/mariadb/case-studies/)
+* [MariaDB FAQ](https://mariadb.com/kb/en/mariadb/faq/)
 * [High Availability for MariaDB & MySQL](https://mariadb.com/solutions/high-availability)
 
 ### 『Tools』
