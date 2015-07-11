@@ -17,7 +17,11 @@ MySQL, the most popular Open Source SQL database management system.
 
 ### 『必读文章』
 * [Top Reasons to Use MySQL](http://www.mysql.com/why-mysql/topreasons.html)
+* [White Paper](http://www.mysql.com/why-mysql/white-papers/)
+* [Presentations](http://www.mysql.com/why-mysql/presentations/)
 * [Case Studies](http://www.mysql.com/why-mysql/case-studies/)
+* [Designing and Implementing Scalable Applications with Memcached and MySQL](http://www.mysql.com/why-mysql/white-papers/scalable-applications-with-memcached-and-mysql/)
+* [MySQL and Memcached](http://www.mysql.com/why-mysql/memcached/)
 * [MySQL出了门，Percona在左，MariaDB在右 -- 叶金荣(yejr)](http://imysql.com/2015/03/19/mysql-percona-mariadb-which-is-your-choosen.shtml)
 * [[MySQL 5.6参考手册阅读笔记|MySQL 5.6参考手册阅读笔记]]
 * [Top 20+ MySQL Best Practices -- Burak Guzel](http://code.tutsplus.com/tutorials/top-20-mysql-best-practices--net-7855)
