@@ -21,6 +21,9 @@ MySQL, the most popular Open Source SQL database management system.
 * [Top 20+ MySQL最佳实践](http://bert82503.iteye.com/blog/2116423)
 * [MySQL出了门，Percona在左，MariaDB在右 -- 叶金荣(yejr)](http://imysql.com/2015/03/19/mysql-percona-mariadb-which-is-your-choosen.shtml)
 
+### 『Tools』
+* [MySQL Workbench - a unified visual tool for database architects, developers, and DBAs](http://www.mysql.com/products/workbench/)
+
 ### 『FAQ系列』
 * [为什么InnoDB表要建议用自增列做主键 -- 叶金荣(yejr)](http://imysql.com/2014/09/14/mysql-faq-why-innodb-table-using-autoinc-int-as-pk.shtml)
 * [为何InnoDB表select count(*)很慢 -- 叶金荣(yejr)](http://imysql.com/2008_05_25_mysql_faq_innodb_count_so_slow)
