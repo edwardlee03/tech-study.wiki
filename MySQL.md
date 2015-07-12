@@ -2,9 +2,13 @@ MySQL, the most popular Open Source SQL database management system.
 
 ### 『参考资料』
 1. [MySQL - Wikipedia](https://en.wikipedia.org/wiki/MySQL) (相关资料入口)
-2. [MySQL at DMOZ](https://www.dmoz.org//Computers/Software/Databases/MySQL/)
-3. [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
-4. [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
+2. [MySQL :: The world's most popular open source database](http://www.mysql.com/)
+3. [White Paper](http://www.mysql.com/why-mysql/white-papers/) (☆☆☆★★)
+4. [Presentations](http://www.mysql.com/why-mysql/presentations/)
+5. [Case Studies](http://www.mysql.com/why-mysql/case-studies/)
+6. [MySQL at DMOZ](https://www.dmoz.org//Computers/Software/Databases/MySQL/)
+7. [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/)
+8. [MySQL 5.6 Reference Manual](http://dev.mysql.com/doc/refman/5.6/en/index.html)
 
 ### 『技术er』
 * [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
@@ -17,15 +21,12 @@ MySQL, the most popular Open Source SQL database management system.
 
 ### 『必读文章』
 * [Top Reasons to Use MySQL](http://www.mysql.com/why-mysql/topreasons.html)
-* [White Paper](http://www.mysql.com/why-mysql/white-papers/)
-* [Presentations](http://www.mysql.com/why-mysql/presentations/)
-* [Case Studies](http://www.mysql.com/why-mysql/case-studies/)
-* [Designing and Implementing Scalable Applications with Memcached and MySQL](http://www.mysql.com/why-mysql/white-papers/scalable-applications-with-memcached-and-mysql/)
-* [MySQL and Memcached](http://www.mysql.com/why-mysql/memcached/)
 * [MySQL出了门，Percona在左，MariaDB在右 -- 叶金荣(yejr)](http://imysql.com/2015/03/19/mysql-percona-mariadb-which-is-your-choosen.shtml)
-* [[MySQL 5.6参考手册阅读笔记|MySQL 5.6参考手册阅读笔记]]
-* [Top 20+ MySQL Best Practices -- Burak Guzel](http://code.tutsplus.com/tutorials/top-20-mysql-best-practices--net-7855)
-* [Top 20+ MySQL最佳实践](http://bert82503.iteye.com/blog/2116423)
+* [Designing and Implementing Scalable Applications with Memcached and MySQL](http://www.mysql.com/why-mysql/white-papers/scalable-applications-with-memcached-and-mysql/) (☆☆☆★★)
+* [MySQL and Memcached](http://www.mysql.com/why-mysql/memcached/)
+* [[MySQL 5.6参考手册阅读笔记|MySQL 5.6参考手册阅读笔记]] (☆☆★★)
+* [Top 20+ MySQL Best Practices -- Burak Guzel](http://code.tutsplus.com/tutorials/top-20-mysql-best-practices--net-7855) (☆☆★)
+* [Top 20+ MySQL最佳实践](http://bert82503.iteye.com/blog/2116423) (☆☆★)
 
 ### 『Tools』
 * [MySQL Workbench - a unified visual tool for database architects, developers, and DBAs](http://www.mysql.com/products/workbench/)
