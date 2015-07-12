@@ -2,7 +2,7 @@ MariaDB is an enhanced, drop-in replacement for MySQL.
 
 ### 『参考资料』
 1. [MariaDB - Wikipedia](https://en.wikipedia.org/wiki/MariaDB) (相关资料入口)
-2. [MariaDB](https://mariadb.com/)
+2. [MariaDB | High availability, scalability and performance beyond MySQL](https://mariadb.com/)
 3. [MariaDB Foundation](https://mariadb.org/)
 4. [MariaDB server - GitHub](https://github.com/MariaDB/server)
 5. [MariaDB Knowledge Base](https://mariadb.com/kb/en/)
