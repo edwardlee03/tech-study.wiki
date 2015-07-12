@@ -111,6 +111,22 @@
 > ###### 13.2.2 DELETE - 删除“匹配的行数据”
  * InnoDB Tables（如何一次性地删除一张大表中的很多行数据）
 
+##### 13.5 SQL Syntax for Prepared Statements - 预编译语句的SQL
+> * Prepared Statements in Application Programs - 应用程序中的预编译语句
+ * PREPARE, EXECUTE, and DEALLOCATE PREPARE Statements
+ * SQL Syntax Allowed in Prepared Statements
+
+> ###### 13.5.1 PREPARE - 准备阶段
+> ###### 13.5.2 EXECUTE - 执行阶段
+> ###### 13.5.3 DEALLOCATE PREPARE - 删除阶段
+
+##### 13.6 Compound-Statement - 组合语句
+> ###### 13.6.1 BEGIN ... END Compound-Statement
+
+##### 13.4 Replication Statements - “复制”语句
+> ###### 13.4.1 SQL Statements for Controlling Master Servers - 控制“主节点”的SQL语句
+> ###### 13.4.2 SQL Statements for Controlling Slave Servers - 控制“从节点”的SQL语句
+
 ##### 13.7 Database Administration Statements - 数据库管理语句
 > ###### 13.7.5 SHOW - 提供“数据库、表、列、服务器状态”的相关信息
  * 13.7.5.6 SHOW COLUMNS - 显示“给定表的列信息”
