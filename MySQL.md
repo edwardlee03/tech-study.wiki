@@ -25,8 +25,8 @@ MySQL, the most popular Open Source SQL database management system.
 * [Designing and Implementing Scalable Applications with Memcached and MySQL](http://www.mysql.com/why-mysql/white-papers/scalable-applications-with-memcached-and-mysql/) (☆☆☆★★)
 * [MySQL and Memcached](http://www.mysql.com/why-mysql/memcached/)
 * [[MySQL 5.6参考手册阅读笔记|MySQL 5.6参考手册阅读笔记]] (☆☆★★)
-* [Top 20+ MySQL Best Practices -- Burak Guzel](http://code.tutsplus.com/tutorials/top-20-mysql-best-practices--net-7855) (☆☆★)
-* [Top 20+ MySQL最佳实践](http://bert82503.iteye.com/blog/2116423) (☆☆★)
+* [Top 20+ MySQL Best Practices -- Burak Guzel](http://code.tutsplus.com/tutorials/top-20-mysql-best-practices--net-7855) (☆☆★★)
+* [Top 20+ MySQL最佳实践](http://bert82503.iteye.com/blog/2116423) (☆☆★★)
 
 ### 『Tools』
 * [MySQL Workbench - a unified visual tool for database architects, developers, and DBAs](http://www.mysql.com/products/workbench/)
