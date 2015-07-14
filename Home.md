@@ -4,6 +4,7 @@
 
 ### 专业技能
 * [[Lua|Lua]]
+* [[Java|Java]]
 * [[Spring MVC|Spring MVC]]
 * [[MySQL|MySQL]]
 * [[Linux|Linux]]
