@@ -18,7 +18,6 @@ Java is a general-purpose computer programming language that is concurrent, clas
  * Reference - Java SE API Documentation - JDK API文档, Developer Guides 开发人员指南, Java Language and Virtual Machine Specifications Java语言和虚拟机规范, Java SE Tools Reference for UNIX JDK工具列表参考
  * Release Notes - Java SE Release Notes JDK发布说明
  * 外部链接 - Java SE on OTN, Java SE Downloads, Java Training, Java Forums, Java Source blog, Java Tutorials blog
-
 * JDK ReadMe - 快速入门指南 ([8](http://www.oracle.com/technetwork/java/javase/jdk-8-readme-2095712.html), [7](http://www.oracle.com/technetwork/java/javase/jdk-7-readme-429198.html))
 * Installation Instructions - 安装说明 (Java SE Installation Guide for OpenJDK 8), [JDK 7 and JRE 7 Installation Guide](http://docs.oracle.com/javase/7/docs/webnotes/install/index.html))
 * [The Java™ Tutorials - Java教程（Java语言导学）](http://docs.oracle.com/javase/tutorial/)
