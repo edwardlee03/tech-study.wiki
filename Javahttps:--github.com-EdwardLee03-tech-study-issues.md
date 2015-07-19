@@ -7,7 +7,13 @@ Java is a general-purpose computer programming language that is concurrent, clas
 4. [Java SE Documentation](http://www.oracle.com/technetwork/java/javase/documentation/index.html) (Downloads JDK Documentation [8](http://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html), [7](http://www.oracle.com/technetwork/java/javase/documentation/java-se-7-doc-download-435117.html))
 
 ### 『必读文章』
-* [Java SE - Overview (Java SE at a Glance)](http://www.oracle.com/technetwork/java/javase/overview/index.html)
+1. [Java Developers (Java Resources for Developers)](http://www.oracle.com/technetwork/java/index.html)
+ * Software Downloads - 下载 (Top Downloads, New Downloads)
+ * Essential Links - 关键链接 (Java APIs, Technical Articles, New to Java, "The Java Source" Blog, Java Developer Newsletter, Java Magazine, Demos and Videos, java.net, Java User Groups, Java Community Process, Adopt A JSR)
+ * Developer Spotlight - 开发人员聚焦
+ * Blogs - 博客
+ * Technologies - 技术 (Java SE - Overview (Java SE at a Glance))
+2. [Java SE - Overview (Java SE at a Glance)](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * [Home：Java Platform, Standard Edition (Java SE) 8 Release 8 - Documentation](http://docs.oracle.com/javase/8/)
  * About Java SE 8 - What's New (Features and Enhancements) 新功能和增强功能介绍, Compatibility Guide 兼容性指南, Known Issues 已知问题列表
  * Download and Install - Download and Installation Instructions 下载和安装说明
