@@ -34,6 +34,7 @@ Java is a general-purpose computer programming language that is concurrent, clas
 6. Installation Instructions - 安装说明 (Java SE Installation Guide for OpenJDK 8), [JDK 7 and JRE 7 Installation Guide](http://docs.oracle.com/javase/7/docs/webnotes/install/index.html))
  * JDK Installation for Linux, Mac, Windows
 7. JDK ReadMe - JDK自述（快速入门指南） ([8](http://www.oracle.com/technetwork/java/javase/jdk-8-readme-2095712.html), [7](http://www.oracle.com/technetwork/java/javase/jdk-7-readme-429198.html))
+8. JDK File Structure
 * [The Java™ Tutorials - Java教程（Java语言导学）](http://docs.oracle.com/javase/tutorial/)
 * [New to Java - Overview (New to Java Programming Center) - 新手学Java](http://www.oracle.com/technetwork/topics/newtojava/overview/index.html)
 * [Java API Specifications](http://www.oracle.com/technetwork/java/api-141528.html)
