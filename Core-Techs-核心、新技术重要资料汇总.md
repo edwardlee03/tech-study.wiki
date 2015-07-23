@@ -12,6 +12,7 @@
 ## 容器技术
 #### Docker
 * [Docker的典型应用场景 -- 魏世江(William)](https://blog.nicescale.com/docker-use-cases/)
+* Docker持续部署图文详解（附实战视频） -- 萧田国、张春源
 
 ## 大数据处理
 
