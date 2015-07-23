@@ -39,12 +39,15 @@ MySQL, the most popular Open Source SQL database management system.
 * [EXPLAIN结果中哪些信息要引起关注 -- 叶金荣(yejr)](http://imysql.com/2015/06/14/mysql-faq-what-important-information-in-explain.shtml)
 * [MySQL复制中slave延迟监控 -- 叶金荣(yejr)](http://imysql.com/2014/08/30/mysql-faq-howto-monitor-slave-lag.shtml)
 
+### 『MySQL优化』
+* [比较全面的MySQL优化参考（上篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/24/mysql-optimization-reference-1.shtml)
+* [比较全面的MySQL优化参考（下篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/29/mysql-optimization-reference-2.shtml)
+* [SAS vs SSD各种模式下MySQL TPCC OLTP对比测试结果 -- 叶金荣(yejr)](http://imysql.cn/2012/09/11/sas-vs-ssd-mysql-tpcc-oltp-benchmark.html)
+
 ### 『SQL调优』
 * [“查询SQL过滤和排序条件涉及的表字段未创建索引”引起慢查询问题，优化后执行时间从70+s下降到0.01s以下](http://bert82503.iteye.com/blog/2212968)
 * [discuz!热帖翻页优化 -- 叶金荣(yejr)](http://imysql.com/2015/04/02/mysql-optimization-case-discuz-hot-post-very-old-paging-optimizing.shtml)
 * [InnoDB表如何更快得到count(*)结果 -- 叶金荣(yejr)](http://imysql.com/2008_06_24_speedup_innodb_count)
 
-### 『MySQL优化』
-* [比较全面的MySQL优化参考（上篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/24/mysql-optimization-reference-1.shtml)
-* [比较全面的MySQL优化参考（下篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/29/mysql-optimization-reference-2.shtml)
-* [SAS vs SSD各种模式下MySQL TPCC OLTP对比测试结果 -- 叶金荣(yejr)](http://imysql.cn/2012/09/11/sas-vs-ssd-mysql-tpcc-oltp-benchmark.html)
+### 『运维』
+* 【负责人亲述】美团的MySQL高效运维之道 -- 侯军伟
