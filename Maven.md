@@ -9,6 +9,6 @@ Apache Maven is a software project management and comprehension tool. Based on t
 1. [Welcome to Apache Maven](http://maven.apache.org/index.html)
 * [What is Maven? - Introduction](http://maven.apache.org/what-is-maven.html)
 * [Feature Summary](http://maven.apache.org/maven-features.html)
-* [Users Centre](http://maven.apache.org/users/index.html) (Download Maven -> Installation Instructions, The 5 minute test, Getting Started Tutorial, Getting Help, POM Reference, Settings Reference)
+* [Users Centre](http://maven.apache.org/users/index.html) (Download Maven, Installation Instructions, Configure, Best Practice - Using a Repository Manager, Run, The 5 minute test, Getting Started Tutorial, Getting Help, POM Reference, Settings Reference)
 * [FAQ – Frequently Asked Technical Questions](http://maven.apache.org/general.html)
 * [Introduction to the POM](http://maven.apache.org/guides/introduction/introduction-to-the-pom.html#Project_Inheritance)
