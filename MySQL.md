@@ -2,13 +2,13 @@ MySQL, the most popular Open Source SQL database management system.
 
 ### 『参考资料』
 1. [MySQL - Wikipedia](https://en.wikipedia.org/wiki/MySQL) (相关资料入口)
-2. [MySQL :: The world's most popular open source database](http://www.mysql.com/)
-3. [White Paper](http://www.mysql.com/why-mysql/white-papers/) (☆☆☆★★)
-4. [Presentations](http://www.mysql.com/why-mysql/presentations/)
-5. [Case Studies](http://www.mysql.com/why-mysql/case-studies/)
-6. [MySQL at DMOZ](https://www.dmoz.org//Computers/Software/Databases/MySQL/)
-7. [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/) ([MySQL 5.6 Reference Manual PDF](http://downloads.mysql.com/docs/refman-5.6-en.pdf))
-8. [MySQL Connector/J Developer Guide PDF](http://downloads.mysql.com/docs/connector-j-en.pdf)
+* [MySQL :: The world's most popular open source database](http://www.mysql.com/)
+* [White Paper](http://www.mysql.com/why-mysql/white-papers/) (☆☆☆★★)
+* [Presentations](http://www.mysql.com/why-mysql/presentations/)
+* [Case Studies](http://www.mysql.com/why-mysql/case-studies/)
+* [MySQL at DMOZ](https://www.dmoz.org//Computers/Software/Databases/MySQL/)
+* [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/) ([MySQL 5.6 Reference Manual PDF](http://downloads.mysql.com/docs/refman-5.6-en.pdf))
+* [MySQL Connector/J Developer Guide PDF](http://downloads.mysql.com/docs/connector-j-en.pdf)
 
 ### 『技术er』
 * [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
