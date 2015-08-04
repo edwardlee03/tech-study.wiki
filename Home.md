@@ -2,6 +2,10 @@
 * [[Core Techs 核心、新技术重要资料汇总|Core Techs 核心、新技术重要资料汇总]]
 * [[Online Issues 线上问题汇总|Online Issues 线上问题汇总]]
 
+### Daily Read - 每日阅读
+* [High Scalability](http://highscalability.com/)
+* [Martin Fowler](http://martinfowler.com/)
+
 ### 专业技能
 * [[Lua|Lua]]
 * [[Java|Java]]
