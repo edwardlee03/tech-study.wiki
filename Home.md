@@ -10,6 +10,7 @@
 * [[Lua|Lua]]
 * [[Java|Java]]
 * [[Spring MVC|Spring MVC]]
+* [[Memcached|Memcached]]
 * [[MySQL|MySQL]]
 * [[Linux|Linux]]
 
