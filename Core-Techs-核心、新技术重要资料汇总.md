@@ -25,10 +25,6 @@
 * [为什么使用Redis及其产品定位 -- 田琪(swingbach)](http://www.infoq.com/cn/articles/tq-why-choose-redis)
 * [Redis监控方案 -- 汪翰翔](http://blog.csdn.net/babydavic/article/details/8554893)
 
-#### Memcached
-* [Memcached全面剖析--PDF总结篇 -- Charlee Li](http://blog.charlee.li/memcached-pdf/)
-* [Memcached全面剖析](http://bert82503.iteye.com/blog/2118146)
-
 ## 数据库
 #### MySQL
 * [Top 20+ MySQL Best Practices -- Burak Guzel](http://code.tutsplus.com/tutorials/top-20-mysql-best-practices--net-7855)
