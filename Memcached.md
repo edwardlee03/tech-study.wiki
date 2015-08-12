@@ -5,6 +5,8 @@ What is Memcached?
 ### 『参考资料』
 1. [Memcached - Wikipedia](https://en.wikipedia.org/wiki/Memcached) (相关资料入口)
 * [memcached - a distributed memory object caching system](http://www.memcached.org/)
+* [Memcached Wiki](https://code.google.com/p/memcached/wiki/NewStart)
+* Memcached FAQ
 
 ### 『必读文章』
 * [Memcached全面剖析--PDF总结篇 -- Charlee Li](http://blog.charlee.li/memcached-pdf/)
