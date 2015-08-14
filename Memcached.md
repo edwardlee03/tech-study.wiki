@@ -11,5 +11,6 @@ What is Memcached?
 ### 『必读文章』
 * [Memcached全面剖析--PDF总结篇 -- Charlee Li](http://blog.charlee.li/memcached-pdf/)
 * [Memcached全面剖析](http://bert82503.iteye.com/blog/2118146)
+* [Memcached数据被踢(evictions>0)现象分析 -- Tim Yang](http://timyang.net/data/memcached-lru-evictions/)
 
 ### 『Tools』
