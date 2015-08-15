@@ -16,3 +16,7 @@ What is Memcached?
 
 ### 『线上问题』
 * [Memcached数据被踢(evictions>0)现象分析 -- Tim Yang](http://timyang.net/data/memcached-lru-evictions/)
+ * 过期的数据如果没被显式调用get，则也要占用空间。
+ * 过期的不要和不过期的数据存在一起，否则不过期的可能被踢。
+ * 从节约内存的角度考虑，即使数据会过期，也不要轻易使用随机字符串作为key，尽量使用定值如uid，这样占用空间的大小相对固定。
+ * 估算空间大小时请用slab size计算，不要按value长度去计算。
