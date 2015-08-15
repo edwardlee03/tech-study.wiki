@@ -13,6 +13,9 @@ What is Memcached?
 * [Memcached全面剖析](http://bert82503.iteye.com/blog/2118146)
 
 ### 『Tools』
+* [memcached-tool - Memcached状态统计和管理工具](https://github.com/EdwardLee03/memcached/blob/master/scripts/memcached-tool)
+ * 显示Slab Classes的统计信息、显示服务器的一般状态信息、显示服务器的设置信息
+* [memcache-top - 实时查看命中率和网络流量](https://github.com/eculver/memcache-top)
 
 ### 『线上问题』
 * [Memcached数据被踢(evictions>0)现象分析 -- Tim Yang](http://timyang.net/data/memcached-lru-evictions/)
