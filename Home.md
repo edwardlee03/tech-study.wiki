@@ -20,7 +20,7 @@
 * [[Memcached|Memcached]]
 * [[MySQL|MySQL]]
 * [[Linux|Linux]]
-* [[HTTP|HTTP]]
+* [[HTTP/2|HTTP/2]]
 
 ### 常用开源工具
 * 版本控制工具（RCS）：[[Git|Git]]、[[GitLab|GitLab]]、[[Mercurial|Mercurial]]
