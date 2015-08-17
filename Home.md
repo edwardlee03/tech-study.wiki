@@ -22,9 +22,10 @@
 * [[Linux|Linux]]
 
 ### 常用开源工具
-* 版本控制工具（RCS）：[[Git|Git]]、[[GitLab|GitLab]]
+* 版本控制工具（RCS）：[[Git|Git]]、[[GitLab|GitLab]]、[[Mercurial|Mercurial]]
 * 自动化构建工具：[[Gradle|Gradle]]、[[Maven|Maven]]
 * 架设私有Maven仓库：Sonatype Nexus
 * 持续集成服务器（CI）：[[Jenkins|Jenkins]]
-* 问题跟踪工具（ITS）：[[JIRA|JIRA]]
-* 项目管理（PM）：[[Redmine|Redmine]](缺陷跟踪工具)
+* 问题跟踪工具（ITS）：[[JIRA|JIRA]] - Atlassian
+* 项目管理工具（PM）：[[Redmine|Redmine]] (缺陷跟踪工具)
+* 知识管理工具（Wiki）：[[Confluence|Confluence]] Dashboard - Atlassian
