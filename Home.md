@@ -17,6 +17,7 @@
 * [[Lua|Lua]]
 * [[Java|Java]]
 * [[Spring MVC|Spring MVC]]
+* [[Redis|Redis]]
 * [[Memcached|Memcached]]
 * [[MySQL|MySQL]]
 * [[Linux|Linux]]
