@@ -38,3 +38,6 @@ Java is a general-purpose computer programming language that is concurrent, clas
 * [The Java™ Tutorials - Java教程（Java语言导学）](http://docs.oracle.com/javase/tutorial/)
 * [New to Java - Overview (New to Java Programming Center) - 新手学Java](http://www.oracle.com/technetwork/topics/newtojava/overview/index.html)
 * [Java API Specifications](http://www.oracle.com/technetwork/java/api-141528.html)
+
+### 『线上问题』
+* [CPU Load过高问题分析和解决方案：HashMap在多线程时存在并发问题（ConcurrentHashMap） -- 张新波 (yikebocai)](http://yikebocai.com/2014/11/cpu-load-too-high/)
