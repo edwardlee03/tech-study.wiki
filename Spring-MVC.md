@@ -12,3 +12,7 @@ Spring helps development teams everywhere build simple, portable, fast and flexi
 * [[开发规范|开发规范]]
 
 ### 『必读文章』
+* Spring Framework发展历程
+ * [What's new in Spring 2.0 and 2.5?](http://docs.spring.io/spring/docs/2.5.x/reference/new-in-2.html)
+ * [What's New in Spring 3](http://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/spring-whats-new.html) (3.0, 3.1, 3.2)
+ * [What’s New in Spring Framework 4.x](http://docs.spring.io/spring/docs/4.2.x/spring-framework-reference/html/spring-whats-new.html) (4.0, 4.1, 4.2)
