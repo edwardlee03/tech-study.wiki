@@ -7,3 +7,8 @@
 3. [Bash Reference Manual](https://www.gnu.org/software/bash/manual/)
 4. [Bash Guide for Beginners](http://tldp.org/LDP/Bash-Beginners-Guide/html/index.html) at [The Linux Documentation Project](http://tldp.org/index.html)
 5. [Advanced Bash Scripting Guide - ](http://tldp.org/LDP/abs/html/index.html) at [The Linux Documentation Project](http://tldp.org/index.html)
+
+### 文章
+* [理解 bashrc 和 profile](https://wido.me/sunteya/understand-bashrc-and-profile/)
+* [getopts - parse utility options](http://pubs.opengroup.org/onlinepubs/9699919799/utilities/getopts.html)
+* [getopts的用法解读](http://blog.163.com/leekwen@126/blog/static/3316622920101543555483/)
