@@ -12,3 +12,5 @@
 * [理解 bashrc 和 profile](https://wido.me/sunteya/understand-bashrc-and-profile/)
 * [getopts - parse utility options](http://pubs.opengroup.org/onlinepubs/9699919799/utilities/getopts.html)
 * [getopts的用法解读](http://blog.163.com/leekwen@126/blog/static/3316622920101543555483/)
+* [echo如何输出带颜色的文本](http://blog.csdn.net/qualcent/article/details/7106483)
+* [Shell脚本中echo显示内容带颜色](http://www.cnblogs.com/lr-ting/archive/2013/02/28/2936792.html)
