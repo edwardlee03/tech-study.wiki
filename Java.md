@@ -41,5 +41,5 @@ Java is a general-purpose computer programming language that is concurrent, clas
 
 ### 『线上问题』
 * [Java问题排查Case - HelloJava](http://hellojava.info/) - bluedavy，毕玄
-* [从一个故障说说Java的三个BlockingQueue | HelloJava](http://hellojava.info/?p=464)
+* [从一个故障说说Java的三个BlockingQueue -- HelloJava](http://hellojava.info/?p=464)
 * [CPU Load过高问题分析和解决方案：死循环和HashMap在多线程时存在并发问题（ConcurrentHashMap） -- 张新波 (yikebocai)](http://yikebocai.com/2014/11/cpu-load-too-high/)
