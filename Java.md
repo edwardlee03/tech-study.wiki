@@ -1,4 +1,4 @@
-Java is a general-purpose computer programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is intended to let application developers "write once, run anywhere" (WORA), meaning that compiled Java code (bytecode) can run on all platforms that support Java without the need for recompilation.
+Java is a general-purpose computer programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is intended to let application developers "write once, run anywhere" (WORA), meaning that compiled Java code (bytecode) can run on all platforms that support Java without the need for recompilation. （特点：并发、基于类、面向对象，目标：一次编写，随处运行，跨平台实现：字节码技术）
 
 ### 『参考资料』
 1. [Java (programming language) - Wikipedia](https://en.wikipedia.org/wiki/Java_%28programming_language%29) (相关资料入口)
@@ -7,7 +7,7 @@ Java is a general-purpose computer programming language that is concurrent, clas
 * [Java SE Documentation](http://www.oracle.com/technetwork/java/javase/documentation/index.html) (Downloads JDK Documentation [8](http://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html), [7](http://www.oracle.com/technetwork/java/javase/documentation/java-se-7-doc-download-435117.html))
 * [Java.net](https://www.java.net/) - The Source for Java Technology Collaboration
 
-### 『必读文章』
+### 『必读文章』- 实践出真知！
 1. [Java Developers (Java Resources for Developers)](http://www.oracle.com/technetwork/java/index.html)
  * Software Downloads - 下载 (Top Downloads, New Downloads)
  * Essential Links - 关键链接 (Java APIs, Technical Articles, New to Java, "The Java Source" Blog, Java Developer Newsletter, Java Magazine, Demos and Videos, java.net, Java User Groups, Java Community Process, Adopt A JSR)
@@ -19,12 +19,11 @@ Java is a general-purpose computer programming language that is concurrent, clas
  * Updates
  * Training & Certification
  * Community - 社区 (Java 8 Event Kit, Adopt a JSR Program, Java.net - The Source for Java Technology Collaboration)
-* [Java SE Documentation](http://www.oracle.com/technetwork/java/javase/documentation/index.html)
 * [Home：Java Platform, Standard Edition (Java SE) 8 Release 8](http://docs.oracle.com/javase/8/) - (Java SE 8 Documentation), Java SE 7 Documentation
  * About Java SE 8 - What's New (Features and Enhancements) 新功能和增强功能介绍, Compatibility Guide 兼容性指南, Known Issues 已知问题列表
  * Download and Install - Download and Installation Instructions 下载和安装说明
  * Write Your First Application - Get Started with Java Java入门
- * Learn the Language - Java Tutorials Learning Paths Java教程学习路径
+ * Learn the Language - [Java Tutorials Learning Paths](http://docs.oracle.com/javase/tutorial/tutorialLearningPaths.html) Java教程学习路径
  * Monitor and Troubleshoot - Java Mission Control Java任务控制台, Java Flight Recorder Java飞行记录仪, Troubleshooting Guide 故障排除指南, HotSpot Virtual Machine Garbage Collection Tuning Guide HotSpot虚拟机垃圾收集调优指南
  * Deploy - Deployment Guide 部署指南
  * Reference - Java SE API Documentation - JDK API文档, Developer Guides 开发人员指南, Java Language and Virtual Machine Specifications Java语言和虚拟机规范, Java SE Tools Reference for UNIX JDK工具列表参考
