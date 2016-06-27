@@ -4,6 +4,7 @@
 * [Xmarks - 发现最好的网站](http://www.xmarks.com/)（【示例】[http://www.xmarks.com/suggest/site/www.highscalability.com](http://www.xmarks.com/suggest/site/www.highscalability.com)）
 * [Wikipedia - 自由的百科全书](http://www.wikipedia.org/)（寻找权威资料的入口）
 * [SlideShare - 上传、分享并发现内容](http://www.slideshare.net)
+* [软矿 - 工欲善其事,必先利其器！](http://www.wowrk.com/)
 
 ### 提问
 * [提问的智慧](http://www.beiww.com/doc/oss/smart-questions.html)
@@ -14,3 +15,6 @@
 * [图书畅销榜 -- 当当网](http://bang.dangdang.com/books/bestsellers)
 * [『只读经典』育儿即育己 -- 刘未鹏(pongba)](http://www.douban.com/doulist/1327794/)
 * [程序员必读书单 -- 巩朋(Lucida), Google Mountain View总部](http://lucida.me/blog/developer-reading-list/)
+
+### 研读开源框架
+* [如何熟悉一个开源项目？](http://www.blogjava.net/killme2008/archive/2012/05/22/378885.html)
