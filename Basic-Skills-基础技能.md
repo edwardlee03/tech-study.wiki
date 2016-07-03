@@ -4,10 +4,10 @@
 * [Xmarks - 发现最好的网站](http://www.xmarks.com/)（示例:[http://www.xmarks.com/suggest/site/www.highscalability.com](http://www.xmarks.com/suggest/site/www.highscalability.com)）
 * [Wikipedia - 自由的百科全书](http://www.wikipedia.org/)（寻找权威资料的入口）
 * [SlideShare - 上传、分享并发现内容](http://www.slideshare.net)
-* [软矿 - 工欲善其事,必先利其器！](http://www.wowrk.com/)
+* [软矿 - 工欲善其事，必先利其器！](http://www.wowrk.com/)
 
 ### 提问
-* [提问的智慧](http://www.beiww.com/doc/oss/smart-questions.html)
+* [提问的智慧](https://github.com/oldratlee/translations/blob/master/how-to-ask-questions-the-smart-way/README.md)
 * [发言的礼仪 —— 参与开源社区](http://bert82503.iteye.com/blog/2197757)
 
 ### 读好书
