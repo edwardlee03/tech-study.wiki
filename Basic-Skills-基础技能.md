@@ -18,3 +18,9 @@
 
 ### 研读开源框架
 * [如何熟悉一个开源项目？](http://www.blogjava.net/killme2008/archive/2012/05/22/378885.html)
+
+### 代码审查
+最重要的一个原则：代码审查**用意**是在代码提交前找到其中的问题——你要发现是它的**正确**。
+
+* [代码评审--流程、工具和最佳实践](http://blog.csdn.net/lenxer/article/details/8719699)
+* [谷歌是如何做代码审查的](http://www.vaikan.com/things-everyone-should-do-code-review/)
