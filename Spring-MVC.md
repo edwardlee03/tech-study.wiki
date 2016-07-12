@@ -1,6 +1,6 @@
 愿景：Let's build a better Enterprise. (让我们构建一个更好的企业。)
 
-Spring helps development teams everywhere build simple, portable, fast and flexible JVM-based systems and applications. (Spring可以帮助开发团队随处构建简单、轻便、快速和灵活的基于JVM的系统和应用。)
+Spring helps development teams everywhere build simple, portable, fast and flexible JVM-based systems and applications. (Spring帮助开发团队随处构建简单、轻便、快速和灵活的基于JVM的系统和应用。)
 
 ### 『参考资料』
 1. [Spring Framework - Wikipedia](https://en.wikipedia.org/wiki/Spring_Framework) (相关资料入口)
