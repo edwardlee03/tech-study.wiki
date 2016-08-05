@@ -13,6 +13,7 @@ MySQL, the most popular Open Source SQL database management system.
 
 ### 『技术er』
 * [资料共享 - 淘宝数据库研发组](http://mysql.taobao.org/index.php?title=%E8%B5%84%E6%96%99%E5%85%B1%E4%BA%AB)
+* [数据库内核月报 - 淘宝数据库研发组](http://mysql.taobao.org/monthly/)
 * [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
 * [MySQL Performance Blog: Percona's MySQL & InnoDB performance and scalability blog](http://www.percona.com/blog/)
 
