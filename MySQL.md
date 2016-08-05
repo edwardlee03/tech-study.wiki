@@ -9,8 +9,10 @@ MySQL, the most popular Open Source SQL database management system.
 * [MySQL at DMOZ](https://www.dmoz.org//Computers/Software/Databases/MySQL/)
 * [MySQL Documentation: MySQL Reference Manuals](http://dev.mysql.com/doc/) ([MySQL 5.6 Reference Manual PDF](http://downloads.mysql.com/docs/refman-5.6-en.pdf))
 * [MySQL Connector/J Developer Guide PDF](http://downloads.mysql.com/docs/connector-j-en.pdf)
+* [淘宝数据库研发组](http://mysql.taobao.org/)
 
 ### 『技术er』
+* [资料共享 - 淘宝数据库研发组](http://mysql.taobao.org/index.php?title=%E8%B5%84%E6%96%99%E5%85%B1%E4%BA%AB)
 * [MySQL中文网 -- 叶金荣(yejr)](http://imysql.com/)
 * [MySQL Performance Blog: Percona's MySQL & InnoDB performance and scalability blog](http://www.percona.com/blog/)
 
@@ -32,12 +34,14 @@ MySQL, the most popular Open Source SQL database management system.
 * [MySQL Workbench - a unified visual tool for database architects, developers, and DBAs](http://www.mysql.com/products/workbench/)
 
 ### 『FAQ系列』
-* [为什么InnoDB表要建议用自增列做主键 -- 叶金荣(yejr)](http://imysql.com/2014/09/14/mysql-faq-why-innodb-table-using-autoinc-int-as-pk.shtml)
+1. [为什么InnoDB表要建议用自增列做主键 -- 叶金荣(yejr)](http://imysql.com/2014/09/14/mysql-faq-why-innodb-table-using-autoinc-int-as-pk.shtml)
 * [为何InnoDB表select count(*)很慢 -- 叶金荣(yejr)](http://imysql.com/2008_05_25_mysql_faq_innodb_count_so_slow)
+* [EXPLAIN执行计划中要重点关注哪些要素 -- 叶金荣(yejr)](http://imysql.com/2015/11/04/mysql-faq-some-important-in-explain.shtml)
+* [EXPLAIN结果中哪些信息要引起关注 -- 叶金荣(yejr)](http://imysql.com/2015/06/14/mysql-faq-what-important-information-in-explain.shtml)
 * [线上环境到底要不要开启query cache -- 叶金荣(yejr)](http://imysql.com/2014/09/05/mysql-faq-why-close-query-cache.shtml)
 * [为什么要关闭query cache，如何关闭 -- 叶金荣(yejr)](http://imysql.com/2015/03/27/mysql-faq-why-should-we-disable-query-cache.shtml)
-* [EXPLAIN结果中哪些信息要引起关注 -- 叶金荣(yejr)](http://imysql.com/2015/06/14/mysql-faq-what-important-information-in-explain.shtml)
 * [MySQL复制中slave延迟监控 -- 叶金荣(yejr)](http://imysql.com/2014/08/30/mysql-faq-howto-monitor-slave-lag.shtml)
+* [防范SQL注入风险 -- 叶金荣(yejr)](http://imysql.com/2016/03/29/mysql-faq-howto-defend-sql-injection.shtml)
 
 ### 『MySQL优化』
 * [比较全面的MySQL优化参考（上篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/24/mysql-optimization-reference-1.shtml)
