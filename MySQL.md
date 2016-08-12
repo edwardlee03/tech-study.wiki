@@ -43,7 +43,7 @@ MySQL, the most popular Open Source SQL database management system.
 * [为什么要关闭query cache，如何关闭 -- 叶金荣(yejr)](http://imysql.com/2015/03/27/mysql-faq-why-should-we-disable-query-cache.shtml)
 * [MySQL复制中slave延迟监控 -- 叶金荣(yejr)](http://imysql.com/2014/08/30/mysql-faq-howto-monitor-slave-lag.shtml)
 * [防范SQL注入风险 -- 叶金荣(yejr)](http://imysql.com/2016/03/29/mysql-faq-howto-defend-sql-injection.shtml)
-* [MySQL更新死锁问题](http://ju.outofmemory.cn/entry/199937)（）
+* [MySQL更新死锁问题](http://ju.outofmemory.cn/entry/199937)（行锁建立在索引之上）
 
 ### 『MySQL优化』
 * [比较全面的MySQL优化参考（上篇） -- 叶金荣(yejr)](http://imysql.com/2015/05/24/mysql-optimization-reference-1.shtml)
