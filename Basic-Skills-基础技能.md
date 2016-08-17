@@ -27,3 +27,4 @@
 
 * [代码评审--流程、工具和最佳实践](http://blog.csdn.net/lenxer/article/details/8719699)
 * [谷歌是如何做代码审查的](http://www.vaikan.com/things-everyone-should-do-code-review/)
+* [说说 Code Review](http://www.chengxuyuan.com/post/1608.html)
