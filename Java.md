@@ -1,13 +1,17 @@
 Java is a general-purpose computer programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is intended to let application developers "write once, run anywhere" (WORA), meaning that compiled Java code (bytecode) can run on all platforms that support Java without the need for recompilation. （特点：并发、基于类、面向对象，目标：一次编写，随处运行，跨平台实现：字节码技术）
 
 ### 『参考资料』
-1. [Java (programming language) - Wikipedia](https://en.wikipedia.org/wiki/Java_%28programming_language%29) (相关资料入口)
-* [Java Developers](http://www.oracle.com/technetwork/java/index.html)
-* [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (JDK, Demos and Samples, Documentation)
-* [Java SE Documentation](http://www.oracle.com/technetwork/java/javase/documentation/index.html) (Downloads JDK Documentation [8](http://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html), [7](http://www.oracle.com/technetwork/java/javase/documentation/java-se-7-doc-download-435117.html))
+1. [Java (programming language) - Wikipedia](https://en.wikipedia.org/wiki/Java_(programming_language)) （相关资料入口）
+* [Java SE at a Glance (Overview)](http://www.oracle.com/technetwork/java/javase/overview/index.html) （Java SE概述：新功能）
+* [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html) （下载JDK、Demos and Samples、Documentation）
+* [Java SE Documentation](http://www.oracle.com/technetwork/java/javase/documentation/index.html) （下载JDK文档：[8](http://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html)、[7](http://www.oracle.com/technetwork/java/javase/documentation/java-se-7-doc-download-435117.html)，包括[Java SE技术文档](http://docs.oracle.com/javase/)、自述文件(README Files)、发行说明(Release Notes)）
+* [Java SE Community at a Glance](http://www.oracle.com/technetwork/java/javase/community/index.html) （社区概述）
+* [Java SE Technologies](http://www.oracle.com/technetwork/java/javase/tech/index.html) （Java SE技术(平台概述)）
+* [Java Language and Virtual Machine Specifications](http://docs.oracle.com/javase/specs/) （Java语言和虚拟机规范）
 * [Java.net](https://www.java.net/) - The Source for Java Technology Collaboration
 
-### 『必读文章』- 实践出真知！
+
+### 『必读文章』 - 实践出真知！
 1. [Java Developers (Java Resources for Developers)](http://www.oracle.com/technetwork/java/index.html)
  * Software Downloads - 下载 (Top Downloads, New Downloads)
  * Essential Links - 关键链接 (Java APIs, Technical Articles, New to Java, "The Java Source" Blog, Java Developer Newsletter, Java Magazine, Demos and Videos, java.net, Java User Groups, Java Community Process, Adopt A JSR)
@@ -34,9 +38,29 @@ Java is a general-purpose computer programming language that is concurrent, clas
  * JDK Installation for Linux, Mac, Windows
 * JDK ReadMe - JDK自述（快速入门指南） ([8](http://www.oracle.com/technetwork/java/javase/jdk-8-readme-2095712.html), [7](http://www.oracle.com/technetwork/java/javase/jdk-7-readme-429198.html))
 * JDK File Structure
-* [The Java™ Tutorials - Java教程（Java语言导学）](http://docs.oracle.com/javase/tutorial/)
-* [New to Java - Overview (New to Java Programming Center) - 新手学Java](http://www.oracle.com/technetwork/topics/newtojava/overview/index.html)
+* [The Java™ Tutorials](http://docs.oracle.com/javase/tutorial/) - Java教程（Java语言导学）
+* [New to Java - Overview (New to Java Programming Center)](http://www.oracle.com/technetwork/topics/newtojava/overview/index.html) - 新手学Java
 * [Java API Specifications](http://www.oracle.com/technetwork/java/api-141528.html)
+
+
+### 『问题排查工具(Tools)』 - 工欲善其事，必先利其器！
+#### 监视Java应用程序
+* [jconsole](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jconsole.html) （启动一个图形化控制台，允许您监控和管理Java应用程序）
+* [jvisualvm](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jvisualvm.html) （可视化地监视、诊断和分析Java应用程序）
+
+#### 监视JVM
+* [jps](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jps.html) -mlv （查看Java进程标识(pid)）
+* [jstat](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstat.html) -gcutil (垃圾回收统计概述)、-class (类加载器统计)、-gc (垃圾回收的堆统计) pid_xxxx （监视JVM的统计信息）
+* [jmc](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmc.html) （Java任务控件是一种分析、监视和诊断工具套件）
+
+#### 故障排除
+##### 堆内存
+* [jmap](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmap.html) -dump:format=b,file=heap.bin pid_xxxx （打印共享对象内存映射或堆内存详细信息）、-histo （打印堆的直方图）
+* [Eclipse Memory Analyzer (MAT)](http://www.eclipse.org/mat/) （内存分析器）
+
+##### 线程堆栈
+* [jstack](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html) -lm pid_xxxx （打印Java线程的堆栈跟踪）
+
 
 ### 『线上问题』
 * [Java问题排查Case - HelloJava](http://hellojava.info/) - bluedavy，毕玄
