@@ -24,6 +24,7 @@
 * [[HTTP/2|HTTP/2]]
 
 ### 常用开源工具
+* 集成开发工具（IDE）：[[IntelliJ IDEA|IntelliJ-IDEA]]
 * 版本控制工具（RCS）：[[Git|Git]]、[[GitLab|GitLab]]、[[Mercurial|Mercurial]]
 * 自动化构建工具：[[Gradle|Gradle]]、[[Maven|Maven]]
 * 架设私有Maven仓库：Sonatype Nexus
