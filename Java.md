@@ -1,4 +1,4 @@
-Java is a general-purpose computer programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is intended to let application developers "write once, run anywhere" (WORA), meaning that compiled Java code (bytecode) can run on all platforms that support Java without the need for recompilation. （特点：并发、基于类、面向对象，目标：一次编写，随处运行，跨平台实现：字节码技术）
+Java is a general-purpose computer programming language that is concurrent, class-based, object-oriented, and specifically designed to have as few implementation dependencies as possible. It is intended to let application developers "write once, run anywhere" (WORA), meaning that compiled Java code (bytecode) can run on all platforms that support Java without the need for recompilation. （特点：并发、基于类、面向对象；目标：一次编写，随处运行；跨平台实现：字节码技术）
 
 ### 『参考资料』
 1. [Java (programming language) - Wikipedia](https://en.wikipedia.org/wiki/Java_(programming_language)) （相关资料入口）
@@ -41,6 +41,10 @@ Java is a general-purpose computer programming language that is concurrent, clas
 * [The Java™ Tutorials](http://docs.oracle.com/javase/tutorial/) - Java教程（Java语言导学）
 * [New to Java - Overview (New to Java Programming Center)](http://www.oracle.com/technetwork/topics/newtojava/overview/index.html) - 新手学Java
 * [Java API Specifications](http://www.oracle.com/technetwork/java/api-141528.html)
+
+
+### 『读书笔记(Books)』
+* [《重读Java Tutorial》](http://www.gmw.cn/01ds/2003-03/05/08-1074E813713FCE3748256CE0000A13BC.htm) - 中华读书报
 
 
 ### 『问题排查工具(Tools)』 - 工欲善其事，必先利其器！
