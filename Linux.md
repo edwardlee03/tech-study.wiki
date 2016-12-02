@@ -1,5 +1,6 @@
 ### 『Tools』
 * [Linux常用性能调优工具索引](http://blog.yufeng.info/archives/2524)
+* [Linux实用命令](linux-utility-commands)
 
 ### Bash (Unix Shell)
 1. [Bash (Unix shell) - Wikipedia](http://en.wikipedia.org/wiki/Bash_%28Unix_shell%29)
