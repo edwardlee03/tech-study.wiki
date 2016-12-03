@@ -48,16 +48,34 @@ Java is a general-purpose computer programming language that is concurrent, clas
 
 
 ### 『问题排查工具(Tools)』 - 工欲善其事，必先利其器！
-#### 监视Java应用程序
-* [jconsole](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jconsole.html) （启动一个图形化控制台，允许您监控和管理Java应用程序）
-* [jvisualvm](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jvisualvm.html) （可视化地监视、诊断和分析Java应用程序）
-
 #### 监视JVM
 * [jps](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jps.html) -mlv （查看Java进程标识(pid)）
 * [jstat](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstat.html) -gcutil (垃圾回收统计概述)、-class (类加载器统计)、-gc (垃圾回收的堆统计) pid_xxxx （监视JVM的统计信息）
 * [jmc](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmc.html) （Java任务控件是一种分析、监视和诊断工具套件）
 
+#### 监视Java应用程序
+* [jconsole](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jconsole.html) （启动一个图形化控制台，允许您监控和管理Java应用程序）
+* [jvisualvm](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jvisualvm.html) （可视化地监视、诊断和分析Java应用程序）
+
 #### 故障排除
+##### top - 系统负载(load average)\任务进程(Tasks)\CPU指标(%Cpu)\内存(Mem)/交换分区(Swap)
+* [top(1) - Linux manual page](http://man7.org/linux/man-pages/man1/top.1.html)
+* [Using the Linux Top Command](https://www.lifewire.com/linux-top-command-2201163)
+* [Understanding the Load Average on Linux and Other Unix-like Systems](http://www.howtogeek.com/194642/understanding-the-load-average-on-linux-and-other-unix-like-systems/)
+
+```
+top -u appweb -d 3 -o %CPU
+top - 13:53:35 up 36 days,  3:46,  2 users,  load average: 0.69, 0.46, 0.56
+Tasks: 552 total,   1 running, 551 sleeping,   0 stopped,   1 zombie
+%Cpu(s):  1.0 us,  0.5 sy,  0.0 ni, 98.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+KiB Mem : 65925364 total,  1151948 free,  4413832 used, 60359584 buff/cache
+KiB Swap: 67059708 total, 67059708 free,        0 used. 60812536 avail Mem
+
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND
+ 6108 appweb    20   0 30.115g 2.250g  17616 S   4.6  3.6  61:42.88 java
+22867 appweb    20   0 1364308 154800  88096 Z   0.0  0.2   0:03.18 chrome
+```
+
 ##### 堆内存
 * [jmap](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmap.html) -dump:format=b,file=heap.bin pid_xxxx （打印共享对象内存映射或堆内存详细信息）、-histo （打印堆的直方图）
 * [Eclipse Memory Analyzer (MAT)](http://www.eclipse.org/mat/) （内存分析器）
