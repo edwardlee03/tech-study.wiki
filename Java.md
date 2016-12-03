@@ -49,8 +49,12 @@ Java is a general-purpose computer programming language that is concurrent, clas
 
 ### 『问题排查工具(Tools)』 - 工欲善其事，必先利其器！
 #### 监视JVM
-* [jps](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jps.html) -mlv （查看Java进程标识(pid)）
-* [jstat](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstat.html) -gcutil (垃圾回收统计概述)、-class (类加载器统计)、-gc (垃圾回收的堆统计) pid_xxxx （监视JVM的统计信息）
+* [jps](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jps.html)（查看Java进程信息(PID)）
+```
+jps -l
+jps -mlv
+```
+* [jstat](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstat.html) -gcutil (垃圾回收统计概述)、-class (类加载器统计)、-gc (垃圾回收的堆统计) PID_xxxx （监视JVM的统计信息）
 * [jmc](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmc.html) （Java任务控件是一种分析、监视和诊断工具套件）
 
 #### 监视Java应用程序
@@ -64,24 +68,29 @@ Java is a general-purpose computer programming language that is concurrent, clas
 * [Understanding the Load Average on Linux and Other Unix-like Systems](http://www.howtogeek.com/194642/understanding-the-load-average-on-linux-and-other-unix-like-systems/)
 
 ```
-top -u appweb -d 3 -o %CPU
-top - 13:53:35 up 36 days,  3:46,  2 users,  load average: 0.69, 0.46, 0.56
-Tasks: 552 total,   1 running, 551 sleeping,   0 stopped,   1 zombie
-%Cpu(s):  1.0 us,  0.5 sy,  0.0 ni, 98.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
-KiB Mem : 65925364 total,  1151948 free,  4413832 used, 60359584 buff/cache
-KiB Swap: 67059708 total, 67059708 free,        0 used. 60812536 avail Mem
+top -d 3 -u appweb -o %CPU
+top -d 3 -u appweb -o %MEM
+top -d 3 -u appweb -o RES
+top -d 3 -u appweb -o TIME+
+
+top - 13:50:48 up 47 days,  3:44,  1 user,  load average: 0.70, 0.63, 0.69
+Tasks: 921 total,   1 running, 920 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  2.3 us,  1.0 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+KiB Mem : 65925364 total,  1600368 free,  5909860 used, 58415136 buff/cache
+KiB Swap: 67059708 total, 67059708 free,        0 used. 59174996 avail Mem
 
   PID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND
- 6108 appweb    20   0 30.115g 2.250g  17616 S   4.6  3.6  61:42.88 java
-22867 appweb    20   0 1364308 154800  88096 Z   0.0  0.2   0:03.18 chrome
+39657 appweb    20   0 30.212g 1.816g  17560 S   4.9  2.9  50:43.57 java
+26957 appweb    20   0 1481432 130956  94504 S   8.5  0.2  38:21.53 chrome
+32982 appweb    20   0 1481432 129416  94112 S   8.9  0.2  32:43.99 chrome
 ```
 
 ##### 堆内存
-* [jmap](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmap.html) -dump:format=b,file=heap.bin pid_xxxx （打印共享对象内存映射或堆内存详细信息）、-histo （打印堆的直方图）
+* [jmap](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmap.html) -dump:format=b,file=heap.bin PID_xxxx （打印共享对象内存映射或堆内存详细信息）、-histo （打印堆的直方图）
 * [Eclipse Memory Analyzer (MAT)](http://www.eclipse.org/mat/) （内存分析器）
 
 ##### 线程堆栈
-* [jstack](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html) -lm pid_xxxx （打印Java线程的堆栈跟踪）
+* [jstack](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html) -lm PID_xxxx （打印Java线程的堆栈跟踪）
 
 
 ### 『线上问题』
