@@ -13,30 +13,30 @@ help (top -h) 和 quit ('q')
 ```shell
 Global-defaults (全局)
            A - Alt display      Off (full-screen)
-         * d - Delay time       1.5 seconds
-         * H - Threads mode     Off (summarize as tasks)
+         * d - Delay time       1.5 seconds （延迟时间：1.5秒）
+         * H - Threads mode     Off (summarize as tasks) （总结模式：任务、线程）
            I - Irix mode        On  (no, 'solaris' smp)
          * p - PID monitoring   Off (show all processes)
          * s - Secure mode      Off (unsecured)
-           B - Bold enable      On  (yes, bold globally)
+           B - Bold enable      On  (yes, bold globally) （全局粗体）
 Summary-Area-defaults (汇总区域)
-           l - Load Avg/Uptime  On  (thus program name)
-           t - Task/Cpu states  On  (1+1 lines, see '1')
-           m - Mem/Swap usage   On  (2 lines worth)
-           1 - Single Cpu       Off (thus multiple cpus)
+           l - Load Avg/Uptime  On  (thus program name) （负载均值）
+           t - Task/Cpu states  On  (1+1 lines, see '1') （任务/CPU状态）
+           m - Mem/Swap usage   On  (2 lines worth) （内存/交换区使用情况）
+           1 - Single Cpu       Off (thus multiple cpus) （多个CPU）
 Task-Area-defaults (任务区域)
-           b - Bold hilite      Off (use 'reverse')
+           b - Bold hilite      Off (use 'reverse') （粗体高亮条）
          * c - Command line     Off (name, not cmdline)
-         * i - Idle tasks       On  (show all tasks)
+         * i - Idle tasks       On  (show all tasks) （显示所有任务）
            J - Num align right  On  (not left justify)
            j - Str align right  Off (not right justify)
            R - Reverse sort     On  (pids high-to-low)
          * S - Cumulative time  Off (no, dead children)
-         * u - User filter      Off (show euid only)
+         * u - User filter      Off (show euid only) （只显示相同的用户）
          * U - User filter      Off (show any uid)
            V - Forest view      On  (show as branches)
-           x - Column hilite    Off (no, sort field)
-           y - Row hilite       On  (yes, running tasks)
+           x - Column hilite    Off (no, sort field) （列高亮条，排序字段）
+           y - Row hilite       On  (yes, running tasks) （行高亮条，运行中的任务）
            z - color/mono       On  (show colors)
 ```
 4、Linux Memory Types (内存类型)
@@ -57,28 +57,43 @@ Task-Area-defaults (任务区域)
     system load avg over the last 1, 5 and 15 minutes
 2b. TASK and CPU States (任务和CPU状态)
     running; sleeping; stopped; zombie (线程状态：运行中；休眠；停止；僵尸)
-    us, user; sy, system; ni, nice; id, idle; wa, IO-wait; hi, hardware interrupts; si, software interrupts; st, time stolen
+    us; sy; ni; id; wa; hi; si; st 
+    (user; system; nice; idle; IO-wait; hardware interrupts; software interrupts; time stolen)
 2c. MEMORY Usage (内存使用情况)
     total, free, used and buff/cache (总内存、已使用内存、空闲内存、缓冲区/高速缓存)
 ```
 7、FIELDS/Columns (字段/列)
 
 #### 使用示例
-1、每隔3秒刷新
+1、每隔3秒刷新\属于appweb用户的任务\按字段降序排序
 ```shell
 $ top -d 3 -u appweb -o %CPU
-$ top -d 3 -u appweb -o %MEM
-$ top -d 3 -u appweb -o +RES
+$ top -d 3 -u appweb -o +%MEM
+$ top -d 3 -u appweb -o RES
 $ top -d 3 -u appweb -o TIME+
 
-top - 01:27:51 up 394 days,  8:12,  1 user,  load average: 0.23, 0.16, 0.19
-Tasks: 1679 total,   1 running, 1671 sleeping,   0 stopped,   7 zombie
-%Cpu(s):  0.5 us,  0.3 sy,  0.0 ni, 99.2 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
-KiB Mem:  65928188 total, 28299820 used, 37628368 free,   431664 buffers
-KiB Swap:  7999484 total,    41492 used,  7957992 free.  1454128 cached Mem
+# 原生配置
+top - 23:41:48 up 395 days,  6:26,  1 user,  load average: 0.46, 0.42, 0.41
+Tasks: 1659 total,   1 running, 1656 sleeping,   0 stopped,   2 zombie
+%Cpu(s):  1.0 us,  1.5 sy,  0.0 ni, 97.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+KiB Mem:  65928188 total, 34067928 used, 31860260 free,   456540 buffers
+KiB Swap:  7999484 total,    41492 used,  7957992 free.  1747168 cached Mem
 
   PID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND
-31600 appweb    20   0 30.426g 2.027g  13828 S   0.7  3.2  44:39.76 java
+31600 appweb    20   0 30.420g 1.441g  13828 S   0.0  2.3  65:38.01 java
+31067 appweb    20   0 1392520  88340  54480 S   6.0  0.1  52:33.10 chrome
+
+# 'E'\'e'\字段管理(PPID/nTH/USED)
+top - 23:41:22 up 395 days,  6:26,  1 user,  load average: 0.50, 0.42, 0.42
+Tasks: 1658 total,   1 running, 1655 sleeping,   0 stopped,   2 zombie
+%Cpu(s):  1.1 us,  0.6 sy,  0.0 ni, 98.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+GiB Mem:    62.874 total,   32.493 used,   30.381 free,    0.435 buffers
+GiB Swap:    7.629 total,    0.040 used,    7.589 free.    1.666 cached Mem
+
+  PID  PPID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND      nTH   USED
+31600     1 appweb    20   0 30.420g 1.442g  13.5m S   1.8  2.3  65:37.60 java         782 1.442g
+31067 31062 appweb    20   0 1359.9m  86.3m  53.2m S   4.6  0.1  52:31.86 chrome        31  86.3m
+48953 48948 appweb    20   0 1360.1m  87.3m  53.2m S   5.5  0.1  47:18.30 chrome        31  87.3m
 ```
 
 #### 交互式命令
@@ -90,7 +105,7 @@ Change delay from 1.0 to 3 (enter/回车)
 ```
 Threads: 7872 total,   1 running, 7862 sleeping,   0 stopped,   9 zombie
 ```
-3、'E'：改变“汇总展示Mem和Swap”部分的默认单位（KiB）
+3、'E'：改变“汇总展示Mem和Swap”的内存默认单位（KiB）
 ```
 GiB Mem:    62.874 total,   26.876 used,   35.998 free,    0.411 buffers
 GiB Swap:    7.629 total,    0.040 used,    7.589 free.    1.382 cached Mem
@@ -123,6 +138,12 @@ Fields Management for window 1:Def, whose current sort field (当前排序字段
   GROUP   = Group Name             vMn     = Minor Faults delta
   PGRP    = Process Group Id     * USED    = Res+Swap Size (KiB)
   TTY     = Controlling Tty        nsIPC   = IPC namespace Inode
+```
+5、'e'：改变“字段/列VIRT、RES和SHR”的内存默认单位（KiB）
+```shell
+  PID  PPID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND      nTH   USED
+31600     1 appweb    20   0 30.420g 1.442g  13.5m S   1.8  2.3  65:37.60 java         782 1.442g
+31067 31062 appweb    20   0 1359.9m  86.3m  53.2m S   4.6  0.1  52:31.86 chrome        31  86.3m
 ```
 
 ### 其它
