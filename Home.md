@@ -1,3 +1,9 @@
+启迪之门
+* [授人以鱼不如授人以渔](http://baike.baidu.com/item/授人以鱼不如授人以渔)：传授给人既有知识，不如传授给人学习知识的方法。
+* [工欲善其事，必先利其器](http://baike.baidu.com/item/工欲善其事，必先利其器)：要做好工作，先要使工具锋利。
+* [知其然，还要知其所以然](http://baike.baidu.com/item/知其然知其所以然)：知道事物的表面现象，也知道事物的本质及其产生的原因。
+
+### Basic - 基础
 * [[Basic Skills 基础技能|Basic Skills 基础技能]]
 * [[Core Techs 核心、新技术重要资料汇总|Core Techs 核心、新技术重要资料汇总]]
 * [[Online Issues 线上问题汇总|Online Issues 线上问题汇总]]
