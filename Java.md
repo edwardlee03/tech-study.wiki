@@ -47,7 +47,9 @@ Java is a general-purpose computer programming language that is concurrent, clas
 * [《重读Java Tutorial》](http://www.gmw.cn/01ds/2003-03/05/08-1074E813713FCE3748256CE0000A13BC.htm) - 中华读书报
 
 
-### 『问题排查工具(Tools)』 - 工欲善其事，必先利其器！
+### 『问题排查工具箱(Toolkit)』 - 工欲善其事，必先利其器！
+[Java程序员常用工具集 - 庄周梦蝶](http://www.blogjava.net/killme2008/archive/2012/04/17/374936.html)
+
 #### 监视JVM
 * [jps](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jps.html)（查看Java进程信息(PID)）
 ```
