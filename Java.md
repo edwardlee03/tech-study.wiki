@@ -96,7 +96,7 @@ KiB Swap: 67059708 total, 67059708 free,        0 used. 59174996 avail Mem
 * [jstack](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html) -lm PID_xxxx （打印Java线程的堆栈跟踪）
 
 
-### 『Java线上问题Cases』
+### 『Java线上问题排查Cases』
 * [从一个故障说说Java的三个BlockingQueue -- HelloJava](http://hellojava.info/?p=464)
 * [CPU Load过高问题分析和解决方案：死循环和HashMap在多线程时存在并发问题（ConcurrentHashMap） -- 张新波 (yikebocai)](http://yikebocai.com/2014/11/cpu-load-too-high/)
 * [YGC越来越慢，为什么 – hellojavacases](http://hellojava.info/?p=514)（用String.intern不当造成的StringTable大，从而导致YGC速度慢）
