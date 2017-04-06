@@ -8,3 +8,6 @@ In computer science, a _remote procedure call (RPC)_ is an **inter-process commu
 ### 『成熟框架』
 1. [Finagle - Twitter](https://github.com/twitter/finagle)
 * [Dubbo - Alibaba](https://github.com/alibaba/dubbo)
+
+### 『干货分享』
+* [分布式服务化系统一致性的“最佳实干”](http://www.jianshu.com/p/1156151e20c8) - 李艳鹏
