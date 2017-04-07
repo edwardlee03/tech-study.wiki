@@ -6,5 +6,5 @@
 
 ### 『成熟框架』
 * [Docker - GitHub](https://github.com/docker/docker) - the open-source application container engine
-* [Kubernetes - GitHub](https://github.com/kubernetes/kubernetes)
-* [Apache Mesos - GitHub](https://github.com/apache/mesos)
+* [Kubernetes - GitHub](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management
+* [Apache Mesos - GitHub](https://github.com/apache/mesos) - abstracts CPU, memory, storage, and other compute resources away from machines (physical or virtual), enabling fault-tolerant and elastic distributed systems
