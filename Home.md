@@ -25,6 +25,7 @@
 #### 技术栈
 * [[Lua|Lua]]
 * [[Java|Java]]
+* [[Scala|Scala]]
 * [[Spring MVC|Spring MVC]]
 * [[Redis|Redis]]
 * [[Memcached|Memcached]]
