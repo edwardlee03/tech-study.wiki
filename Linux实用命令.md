@@ -1,3 +1,4 @@
+
 ### top - 系统负载(load average)\任务进程(Tasks)\CPU指标(%Cpu)\内存(Mem)/交换分区(Swap)
 * [top(1) - Linux manual page](http://man7.org/linux/man-pages/man1/top.1.html)
 
@@ -18,14 +19,14 @@ Global-defaults (全局)
            I - Irix mode        On  (no, 'solaris' smp)
          * p - PID monitoring   Off (show all processes)
          * s - Secure mode      Off (unsecured)
-           B - Bold enable      On  (yes, bold globally) （全局粗体）
+         * B - Bold enable      On  (yes, bold globally) （全局粗体）
 Summary-Area-defaults (汇总区域)
            l - Load Avg/Uptime  On  (thus program name) （负载均值）
            t - Task/Cpu states  On  (1+1 lines, see '1') （任务/CPU状态）
            m - Mem/Swap usage   On  (2 lines worth) （内存/交换区使用情况）
            1 - Single Cpu       Off (thus multiple cpus) （多个CPU）
 Task-Area-defaults (任务区域)
-           b - Bold hilite      Off (use 'reverse') （粗体高亮条）
+         * b - Bold hilite      Off (use 'reverse') （粗体高亮条）
          * c - Command line     Off (name, not cmdline)
          * i - Idle tasks       On  (show all tasks) （显示所有任务）
            J - Num align right  On  (not left justify)
@@ -71,6 +72,8 @@ $ top -d 3 -u appweb -o %CPU
 $ top -d 3 -u appweb -o +%MEM
 $ top -d 3 -u appweb -o RES
 $ top -d 3 -u appweb -o TIME+
+$ jps -lmv
+$ top -d 3 -o %CPU -p 397
 
 # 原生配置
 top - 23:41:48 up 395 days,  6:26,  1 user,  load average: 0.46, 0.42, 0.41
@@ -90,10 +93,10 @@ Tasks: 1658 total,   1 running, 1655 sleeping,   0 stopped,   2 zombie
 GiB Mem:    62.874 total,   32.493 used,   30.381 free,    0.435 buffers
 GiB Swap:    7.629 total,    0.040 used,    7.589 free.    1.666 cached Mem
 
-  PID  PPID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND      nTH   USED
-31600     1 appweb    20   0 30.420g 1.442g  13.5m S   1.8  2.3  65:37.60 java         782 1.442g
-31067 31062 appweb    20   0 1359.9m  86.3m  53.2m S   4.6  0.1  52:31.86 chrome        31  86.3m
-48953 48948 appweb    20   0 1360.1m  87.3m  53.2m S   5.5  0.1  47:18.30 chrome        31  87.3m
+  PID  PPID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND     PPID  nTH   USED
+31600     1 appweb    20   0 30.420g 1.442g  13.5m S   1.8  2.3  65:37.60 java       48138  782 1.442g
+31067 31062 appweb    20   0 1359.9m  86.3m  53.2m S   4.6  0.1  52:31.86 chrome     48138   31  86.3m
+48953 48948 appweb    20   0 1360.1m  87.3m  53.2m S   5.5  0.1  47:18.30 chrome     48138   31  87.3m
 ```
 
 #### 交互式命令
@@ -157,3 +160,4 @@ cat /proc/version
 # CPU相关信息（包括型号、主频、内核信息等）
 cat /proc/cpuinfo
 ```
+
