@@ -1,5 +1,5 @@
 
-### top - 系统负载(load average)\任务进程(Tasks)\CPU指标(%Cpu)\内存(Mem)/交换分区(Swap)
+### top - 系统负载(load average)\任务进程(Tasks)\CPU指标(%Cpu)\内存(Mem)\交换分区(Swap)
 * [top(1) - Linux manual page](http://man7.org/linux/man-pages/man1/top.1.html)
 
 1、获取帮助和退出
