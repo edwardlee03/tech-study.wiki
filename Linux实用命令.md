@@ -28,7 +28,7 @@ Summary-Area-defaults (汇总区域)
 Task-Area-defaults (任务区域)
          * b - Bold hilite      Off (use 'reverse') （粗体高亮条）
          * c - Command line     Off (name, not cmdline)
-         * i - Idle tasks       On  (show all tasks) （显示所有任务）
+           i - Idle tasks       On  (show all tasks) （显示所有任务）
            J - Num align right  On  (not left justify)
            j - Str align right  Off (not right justify)
            R - Reverse sort     On  (pids high-to-low)
@@ -36,8 +36,8 @@ Task-Area-defaults (任务区域)
          * u - User filter      Off (show euid only) （只显示相同的用户）
          * U - User filter      Off (show any uid)
            V - Forest view      On  (show as branches)
-           x - Column hilite    Off (no, sort field) （列高亮条，排序字段）
-           y - Row hilite       On  (yes, running tasks) （行高亮条，运行中的任务）
+         * x - Column hilite    Off (no, sort field) （列高亮条，排序字段）
+         * y - Row hilite       On  (yes, running tasks) （行高亮条，运行中的任务）
            z - color/mono       On  (show colors)
 ```
 4、Linux Memory Types (内存类型)
@@ -100,20 +100,24 @@ GiB Swap:    7.629 total,    0.040 used,    7.589 free.    1.666 cached Mem
 ```
 
 #### 交互式命令
-1、'd'/'s'：改变延迟时间
-```
-Change delay from 1.0 to 3 (enter/回车)
-```
-2、'H'：线程模式（结合"-p pid"选项）
+1、'H'：线程模式（结合"-p pid"选项）
 ```
 Threads: 7872 total,   1 running, 7862 sleeping,   0 stopped,   9 zombie
 ```
-3、'E'：改变“汇总展示Mem和Swap”的内存默认单位（KiB）
+2、'E'：改变“汇总展示Mem和Swap”的内存默认单位（KiB）
 ```
 GiB Mem:    62.874 total,   26.876 used,   35.998 free,    0.411 buffers
 GiB Swap:    7.629 total,    0.040 used,    7.589 free.    1.382 cached Mem
 ```
-4、'f'/'F'：字段显示管理
+3、'e'：改变“字段/列VIRT、RES和SHR”的内存默认单位（KiB）
+```shell
+  PID  PPID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND     PPID  nTH   USED
+31600     1 appweb    20   0 30.420g 1.442g  13.5m S   1.8  2.3  65:37.60 java       48138  782 1.442g
+31067 31062 appweb    20   0 1359.9m  86.3m  53.2m S   4.6  0.1  52:31.86 chrome     48138   31  86.3m
+```
+4、'x+y'：列、行高亮条(加粗)
+
+5、'f'/'F'：字段显示管理
 ```shell
 Fields Management for window 1:Def, whose current sort field (当前排序字段) is %CPU
    Navigate (导航) with Up/Dn, Right selects for move (选择移动) then <Enter> or Left commits,
@@ -142,11 +146,9 @@ Fields Management for window 1:Def, whose current sort field (当前排序字段
   PGRP    = Process Group Id     * USED    = Res+Swap Size (KiB)
   TTY     = Controlling Tty        nsIPC   = IPC namespace Inode
 ```
-5、'e'：改变“字段/列VIRT、RES和SHR”的内存默认单位（KiB）
-```shell
-  PID  PPID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND      nTH   USED
-31600     1 appweb    20   0 30.420g 1.442g  13.5m S   1.8  2.3  65:37.60 java         782 1.442g
-31067 31062 appweb    20   0 1359.9m  86.3m  53.2m S   4.6  0.1  52:31.86 chrome        31  86.3m
+6、'd'/'s'：改变延迟时间
+```
+Change delay from 1.0 to 3 (enter/回车)
 ```
 
 ### 其它
@@ -160,4 +162,3 @@ cat /proc/version
 # CPU相关信息（包括型号、主频、内核信息等）
 cat /proc/cpuinfo
 ```
-
