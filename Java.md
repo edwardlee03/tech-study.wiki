@@ -57,7 +57,7 @@ Java is a general-purpose computer programming language that is concurrent, clas
 jps -l
 jps -mlv
 ```
-* [JDK工具 jstat](jdk-tool-jstat)
+* [jstat](jdk-tool-jstat)
 * [jmc](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmc.html) （Java任务控件是一种分析、监视和诊断工具套件）
 
 #### 监视Java应用程序
