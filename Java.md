@@ -55,7 +55,7 @@ Java is a general-purpose computer programming language that is concurrent, clas
 * [jps](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jps.html)（查看Java进程信息(PID)）
 ```
 jps -l
-jps -mlv
+jps -mlv | grep {app_name}
 ```
 * [jstat](jdk-tool-jstat)
 * [jmc](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmc.html) （Java任务控件是一种分析、监视和诊断工具套件）
@@ -72,31 +72,29 @@ jps -mlv
 * [top - Linux实用命令](https://github.com/EdwardLee03/tech-study/wiki/Linux实用命令#top---系统负载load-average任务进程taskscpu指标cpu内存mem交换分区swap)
 
 ```
-top -d 3 -u appweb -o %CPU
-top -d 3 -u appweb -o %MEM
-top -d 3 -u appweb -o RES
-top -d 3 -u appweb -o TIME+
-jps -lmv
-top -d 3 -o %CPU -p 397
+$ top -d 3 -u appweb -o %CPU
+$ top -d 3 -u appweb -o RES
+$ top -d 3 -u appweb -o TIME+
+$ jps -lmv
+$ top -d 3 -o %CPU -p 397
 
-top - 13:50:48 up 47 days,  3:44,  1 user,  load average: 0.70, 0.63, 0.69
-Tasks: 921 total,   1 running, 920 sleeping,   0 stopped,   0 zombie
-%Cpu(s):  2.3 us,  1.0 sy,  0.0 ni, 96.7 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
-KiB Mem : 65925364 total,  1600368 free,  5909860 used, 58415136 buff/cache
-KiB Swap: 67059708 total, 67059708 free,        0 used. 59174996 avail Mem
+top - 23:41:48 up 395 days,  6:26,  1 user,  load average: 0.46, 0.42, 0.41
+Tasks: 1659 total,   1 running, 1656 sleeping,   0 stopped,   2 zombie
+%Cpu(s):  1.0 us,  1.5 sy,  0.0 ni, 97.5 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+KiB Mem:  65928188 total, 34067928 used, 31860260 free,   456540 buffers
+KiB Swap:  7999484 total,    41492 used,  7957992 free.  1747168 cached Mem
 
   PID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND
-39657 appweb    20   0 30.212g 1.816g  17560 S   4.9  2.9  50:43.57 java
-26957 appweb    20   0 1481432 130956  94504 S   8.5  0.2  38:21.53 chrome
-32982 appweb    20   0 1481432 129416  94112 S   8.9  0.2  32:43.99 chrome
+31600 appweb    20   0 30.420g 1.441g  13828 S   0.0  2.3  65:38.01 java
+31067 appweb    20   0 1392520  88340  54480 S   6.0  0.1  52:33.10 chrome
 ```
 
-##### 堆内存
-* [jmap](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmap.html) -dump:format=b,file=heap.bin PID_xxxx （打印共享对象内存映射或堆内存详细信息）、-histo （打印堆的直方图）
+##### 内存堆
+* [jmap](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmap.html) -dump:format=b,file=heap.bin pid （打印共享对象内存映射或堆内存详细信息）、-histo （打印堆的直方图）
 * [Eclipse Memory Analyzer (MAT)](http://www.eclipse.org/mat/)：内存分析器
 
-##### 线程堆栈
-* [jstack](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html) -l {pid} > jstack-{pid}.dump （打印Java线程的堆栈跟踪）
+##### 线程栈
+* [jstack](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html) -l {pid} > jstack-{pid}.dump （打印Java线程的栈跟踪）
 * [IBM Thread and Monitor Dump Analyze for Java](https://www.ibm.com/developerworks/community/groups/service/html/communityview?communityUuid=2245aa39-fa5c-4475-b891-14c205f7333c)：线程分析器
 
 
