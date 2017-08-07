@@ -69,12 +69,15 @@ jps -mlv
 * [top(1) - Linux manual page](http://man7.org/linux/man-pages/man1/top.1.html)
 * [Using the Linux Top Command](https://www.lifewire.com/linux-top-command-2201163)
 * [Understanding the Load Average on Linux and Other Unix-like Systems](http://www.howtogeek.com/194642/understanding-the-load-average-on-linux-and-other-unix-like-systems/)
+* [top - Linux实用命令](https://github.com/EdwardLee03/tech-study/wiki/Linux实用命令#top---系统负载load-average任务进程taskscpu指标cpu内存mem交换分区swap)
 
 ```
 top -d 3 -u appweb -o %CPU
 top -d 3 -u appweb -o %MEM
 top -d 3 -u appweb -o RES
 top -d 3 -u appweb -o TIME+
+jps -lmv
+top -d 3 -o %CPU -p 397
 
 top - 13:50:48 up 47 days,  3:44,  1 user,  load average: 0.70, 0.63, 0.69
 Tasks: 921 total,   1 running, 920 sleeping,   0 stopped,   0 zombie
@@ -93,7 +96,7 @@ KiB Swap: 67059708 total, 67059708 free,        0 used. 59174996 avail Mem
 * [Eclipse Memory Analyzer (MAT)](http://www.eclipse.org/mat/) （内存分析器）
 
 ##### 线程堆栈
-* [jstack](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html) -lm PID_xxxx （打印Java线程的堆栈跟踪）
+* [jstack](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html) -l {pid} > jstack-{pid}.dump （打印Java线程的堆栈跟踪）
 
 
 ### 『Java线上问题排查Cases』
