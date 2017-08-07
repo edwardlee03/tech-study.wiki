@@ -57,7 +57,7 @@ Java is a general-purpose computer programming language that is concurrent, clas
 jps -l
 jps -mlv
 ```
-* [jstat](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstat.html) -gcutil (垃圾回收统计概述)、-class (类加载器统计)、-gc (垃圾回收的堆统计) PID_xxxx （监视JVM的统计信息）
+* [JDK工具 jstat](jdk-tool-jstat)
 * [jmc](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmc.html) （Java任务控件是一种分析、监视和诊断工具套件）
 
 #### 监视Java应用程序
