@@ -93,10 +93,11 @@ KiB Swap: 67059708 total, 67059708 free,        0 used. 59174996 avail Mem
 
 ##### 堆内存
 * [jmap](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jmap.html) -dump:format=b,file=heap.bin PID_xxxx （打印共享对象内存映射或堆内存详细信息）、-histo （打印堆的直方图）
-* [Eclipse Memory Analyzer (MAT)](http://www.eclipse.org/mat/) （内存分析器）
+* [Eclipse Memory Analyzer (MAT)](http://www.eclipse.org/mat/)：内存分析器
 
 ##### 线程堆栈
 * [jstack](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html) -l {pid} > jstack-{pid}.dump （打印Java线程的堆栈跟踪）
+* [IBM Thread and Monitor Dump Analyze for Java](https://www.ibm.com/developerworks/community/groups/service/html/communityview?communityUuid=2245aa39-fa5c-4475-b891-14c205f7333c)：线程分析器
 
 
 ### 『Java线上问题排查Cases』
