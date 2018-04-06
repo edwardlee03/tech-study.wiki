@@ -2,13 +2,13 @@ Java is a general-purpose computer programming language that is concurrent, clas
 
 ### 『参考资料』
 1. [Java (programming language) - Wikipedia](https://en.wikipedia.org/wiki/Java_(programming_language)) （相关资料入口）
-* [Java SE at a Glance (Overview)](http://www.oracle.com/technetwork/java/javase/overview/index.html) （Java SE概述：新功能）
-* [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html) （下载JDK、Demos and Samples、Documentation）
-* [Java SE Documentation](http://www.oracle.com/technetwork/java/javase/documentation/index.html) （下载JDK文档：[8](http://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html)、[7](http://www.oracle.com/technetwork/java/javase/documentation/java-se-7-doc-download-435117.html)，包括[Java SE技术文档](http://docs.oracle.com/javase/)、自述文件(README Files)、发行说明(Release Notes)）
-* [Java SE Community at a Glance](http://www.oracle.com/technetwork/java/javase/community/index.html) （社区概述）
-* [Java SE Technologies](http://www.oracle.com/technetwork/java/javase/tech/index.html) （Java SE技术(平台概述)）
-* [Java Language and Virtual Machine Specifications](http://docs.oracle.com/javase/specs/) （Java语言和虚拟机规范）
-* [Java.net](https://www.java.net/) - The Source for Java Technology Collaboration
+1. [Java SE at a Glance (Overview)](http://www.oracle.com/technetwork/java/javase/overview/index.html) （Java SE概述：新功能）
+[Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html) （下载JDK、Demos and Samples、Documentation）
+1. [Java SE Documentation](http://www.oracle.com/technetwork/java/javase/documentation/index.html) （下载JDK文档：[8](http://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html)、[7](http://www.oracle.com/technetwork/java/javase/documentation/java-se-7-doc-download-435117.html)，包括[Java SE技术文档](http://docs.oracle.com/javase/)、自述文件(README Files)、发行说明(Release Notes)）
+1. [Java SE Community at a Glance](http://www.oracle.com/technetwork/java/javase/community/index.html) （社区概述）
+1. [Java SE Technologies](http://www.oracle.com/technetwork/java/javase/tech/index.html) （Java SE技术(平台概述)）
+1. [Java Language and Virtual Machine Specifications](http://docs.oracle.com/javase/specs/) （Java语言和虚拟机规范）
+1. [Java.net](https://www.java.net/) - The Source for Java Technology Collaboration
 
 
 ### 『必读文章』 - 实践出真知！
