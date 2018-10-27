@@ -4,7 +4,6 @@
 * [Xmarks - 发现最好的网站](http://www.xmarks.com/)（示例:[http://www.xmarks.com/suggest/site/www.highscalability.com](http://www.xmarks.com/suggest/site/www.highscalability.com)）
 * [Wikipedia - 自由的百科全书](http://www.wikipedia.org/)（寻找权威资料的入口）
 * [SlideShare - 上传、分享并发现内容](http://www.slideshare.net)
-* [软矿 - 工欲善其事，必先利其器！](http://www.wowrk.com/)
 
 ### 好读书，读好书
 * [五星图书榜-累计榜 -- 当当网](http://bang.dangdang.com/books/fivestars/01.00.00.00.00.00-all-0-0-1-1)
