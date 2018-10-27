@@ -8,7 +8,9 @@ Java is a general-purpose computer programming language that is concurrent, clas
 1. [Java SE Community at a Glance](http://www.oracle.com/technetwork/java/javase/community/index.html) （社区概述）
 1. [Java SE Technologies](http://www.oracle.com/technetwork/java/javase/tech/index.html) （Java SE技术(平台概述)）
 1. [Java Language and Virtual Machine Specifications](http://docs.oracle.com/javase/specs/) （Java语言和虚拟机规范）
-1. [Java.net](https://www.java.net/) - The Source for Java Technology Collaboration
+1. [OpenJDK - Wikipedia](https://en.wikipedia.org/wiki/OpenJDK) （相关资料入口）
+1. [OpenJDK](https://openjdk.java.net/)
+1. [JavaWorld](https://www.javaworld.com/)
 
 
 ### 『必读文章』 - 实践出真知！
@@ -41,7 +43,7 @@ Java is a general-purpose computer programming language that is concurrent, clas
 * [The Java™ Tutorials](http://docs.oracle.com/javase/tutorial/) - Java教程（Java语言导学）
 * [New to Java - Overview (New to Java Programming Center)](http://www.oracle.com/technetwork/topics/newtojava/overview/index.html) - 新手学Java
 * [Java API Specifications](http://www.oracle.com/technetwork/java/api-141528.html)
-* [Java问题排查的Case - HelloJava](http://hellojava.info/) - bluedavy，毕玄
+* [Java问题排查的Case - HelloJava](http://hellojava.info/) - bluedavy，毕玄（阿里同学遇到的问题）
 
 
 ### 『读书笔记(Books)』
@@ -102,3 +104,4 @@ KiB Swap:  7999484 total,    41492 used,  7957992 free.  1747168 cached Mem
 * [从一个故障说说Java的三个BlockingQueue -- HelloJava](http://hellojava.info/?p=464)
 * [CPU Load过高问题分析和解决方案：死循环和HashMap在多线程时存在并发问题（ConcurrentHashMap） -- 张新波 (yikebocai)](http://yikebocai.com/2014/11/cpu-load-too-high/)
 * [YGC越来越慢，为什么 – hellojavacases](http://hellojava.info/?p=514)（用String.intern不当造成的StringTable大，从而导致YGC速度慢）
+
