@@ -10,7 +10,6 @@ Java is a general-purpose computer programming language that is concurrent, clas
 1. [Java Language and Virtual Machine Specifications](http://docs.oracle.com/javase/specs/) （Java语言和虚拟机规范）
 1. [OpenJDK - Wikipedia](https://en.wikipedia.org/wiki/OpenJDK) （相关资料入口）
 1. [OpenJDK](https://openjdk.java.net/)
-1. [JavaWorld](https://www.javaworld.com/)
 
 
 ### 『必读文章』 - 实践出真知！
@@ -20,12 +19,12 @@ Java is a general-purpose computer programming language that is concurrent, clas
  * Developer Spotlight - 开发人员聚焦
  * Blogs - 博客
  * Technologies - 技术 (Java SE - Overview (Java SE at a Glance - Java SE 一览))
-* [Java SE - Overview (Java SE at a Glance - Java SE 一览)](http://www.oracle.com/technetwork/java/javase/overview/index.html)
+2. [Java SE - Overview (Java SE at a Glance - Java SE 一览)](http://www.oracle.com/technetwork/java/javase/overview/index.html)
  * What's New - 新特性 (Java SE 8 is Now Available - 提供增强的开发人员生产力、通过减少的样板代码来显著地提高应用的性能、改进的集合和注解、简单的并行编程模型、更有效地使用现代多核处理器, Security of the Java Platform (Secure Coding Guidelines for Java SE), Java Mission Control, Archive of Technical Articles - 技术文章存档)
  * Updates
  * Training & Certification
  * Community - 社区 (Java 8 Event Kit, Adopt a JSR Program, Java.net - The Source for Java Technology Collaboration)
-* [Home：Java Platform, Standard Edition (Java SE) 8 Release 8](http://docs.oracle.com/javase/8/) - (Java SE 8 Documentation), Java SE 7 Documentation
+3. [Home：Java Platform, Standard Edition (Java SE) 8 Release 8](http://docs.oracle.com/javase/8/) - (Java SE 8 Documentation), Java SE 7 Documentation
  * About Java SE 8 - What's New (Features and Enhancements) 新功能和增强功能介绍, Compatibility Guide 兼容性指南, Known Issues 已知问题列表
  * Download and Install - Download and Installation Instructions 下载和安装说明
  * Write Your First Application - Get Started with Java Java入门
@@ -35,15 +34,15 @@ Java is a general-purpose computer programming language that is concurrent, clas
  * Reference - Java SE API Documentation - JDK API文档, Developer Guides 开发人员指南, Java Language and Virtual Machine Specifications Java语言和虚拟机规范, Java SE Tools Reference for UNIX JDK工具列表参考
  * Release Notes - Java SE Release Notes JDK发布说明
  * 外部链接 - Java SE on OTN, Java SE Downloads, Java Training, Java Forums, Java Source blog, Java Tutorials blog
-* [Java SE - Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* Installation Instructions - 安装说明 (Java SE Installation Guide for OpenJDK 8), [JDK 7 and JRE 7 Installation Guide](http://docs.oracle.com/javase/7/docs/webnotes/install/index.html))
+4. [Java SE - Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+ * Installation Instructions - 安装说明 (Java SE Installation Guide for OpenJDK 8), [JDK 7 and JRE 7 Installation Guide](http://docs.oracle.com/javase/7/docs/webnotes/install/index.html))
  * JDK Installation for Linux, Mac, Windows
-* JDK ReadMe - JDK自述（快速入门指南） ([8](http://www.oracle.com/technetwork/java/javase/jdk-8-readme-2095712.html), [7](http://www.oracle.com/technetwork/java/javase/jdk-7-readme-429198.html))
-* JDK File Structure
-* [The Java™ Tutorials](http://docs.oracle.com/javase/tutorial/) - Java教程（Java语言导学）
-* [New to Java - Overview (New to Java Programming Center)](http://www.oracle.com/technetwork/topics/newtojava/overview/index.html) - 新手学Java
-* [Java API Specifications](http://www.oracle.com/technetwork/java/api-141528.html)
-* [Java问题排查的Case - HelloJava](http://hellojava.info/) - bluedavy，毕玄（阿里同学遇到的问题）
+ * JDK ReadMe - JDK自述（快速入门指南） ([8](http://www.oracle.com/technetwork/java/javase/jdk-8-readme-2095712.html), [7](http://www.oracle.com/technetwork/java/javase/jdk-7-readme-429198.html))
+ * JDK File Structure
+5. [The Java™ Tutorials](http://docs.oracle.com/javase/tutorial/) - Java教程（Java语言导学）
+6. [New to Java - Overview (New to Java Programming Center)](http://www.oracle.com/technetwork/topics/newtojava/overview/index.html) - 新手学Java
+7. [Java API Specifications](http://www.oracle.com/technetwork/java/api-141528.html)
+8. [Java问题排查的Case - HelloJava](http://hellojava.info/) - bluedavy，毕玄（阿里同学遇到的问题）
 
 
 ### 『读书笔记(Books)』
