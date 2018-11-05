@@ -40,6 +40,45 @@ $ jstat -gcutil -h7 5942 1s
   0.00  33.33  65.83  84.88  97.65  95.11 465523 2511.990 12817 1827.756 4339.745
 ```
 
+```
+-gcutil option
+Summary of garbage collection statistics.
+垃圾收集统计摘要。
+
+S0: Survivor space 0 utilization as a percentage of the space's current capacity.
+S0: 幸存者区0的使用率（代数 >= 1）
+
+S1: Survivor space 1 utilization as a percentage of the space's current capacity.
+S1: 幸存者区1的使用率
+
+E: Eden space utilization as a percentage of the space's current capacity.
+E: 伊甸园的的使用率（new Object）
+
+O: Old space utilization as a percentage of the space's current capacity.
+O: 老生代内存区的使用率（代数 >= 15）
+
+M: Metaspace utilization as a percentage of the space's current capacity.
+M: 元空间的使用率
+
+CCS: Compressed class space utilization as a percentage.
+CCS: 压缩的类空间的使用率
+
+YGC: Number of young generation GC events.
+YGC: 年轻代GC事件的数量
+
+YGCT: Young generation garbage collection time.
+YGCT: 年轻代垃圾收集的时间
+
+FGC: Number of full GC events.
+FGC: 完整GC事件的数量
+
+FGCT: Full garbage collection time.
+FGCT: 完整垃圾收集的时间
+
+GCT: Total garbage collection time.
+GCT: 总的垃圾收集时间
+```
+
 ## GC堆统计 - Garbage-collected heap statistics
 ```
 $ jstat -gc -h7 5942 1s
