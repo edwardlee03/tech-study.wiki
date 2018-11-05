@@ -52,16 +52,10 @@ S1: Survivor space 1 utilization as a percentage of the space's current capacity
 S1: 幸存者区1的使用率（To Space，代数 >= 1）
 
 E: Eden space utilization as a percentage of the space's current capacity.
-E: 伊甸园的的使用率（new Object）
-
-PS Young Generation/年轻代：Eden space/伊甸园，Survivor space 0/幸存者区0，Survivor space 1/幸存者区1
+E: 伊甸园的使用率（new Object）
 
 O: Old space utilization as a percentage of the space's current capacity.
 O: 年老代空间的使用率（代数 >= 15）
-
-PS Old Generation/年老代：Old space
-
-JVM Heap (-Xms -Xmx)：Eden space/伊甸园，Survivor space 0/幸存者区0，Survivor space 1/幸存者区1，Old space/年老代
 
 M: Metaspace utilization as a percentage of the space's current capacity.
 M: 元空间的使用率
@@ -83,9 +77,6 @@ FGCT: 完整垃圾收集的时间
 
 GCT: Total garbage collection time.
 GCT: 总的垃圾收集时间
-
-Minor GC/YGC：Eden space/伊甸园
-Major GC/FGC：Old space/年老代
 ```
 
 ## GC堆统计 - Garbage-collected heap statistics
