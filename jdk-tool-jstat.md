@@ -55,7 +55,7 @@ E: Eden space utilization as a percentage of the space's current capacity.
 E: 伊甸园的使用率（new Object）
 
 O: Old space utilization as a percentage of the space's current capacity.
-O: 年老代空间的使用率（代数 >= 15）
+O: 老年代空间的使用率（代数 >= 15）
 
 M: Metaspace utilization as a percentage of the space's current capacity.
 M: 元空间的使用率
