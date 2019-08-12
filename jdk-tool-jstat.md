@@ -64,10 +64,10 @@ CCS: Compressed class space utilization as a percentage.
 CCS: 压缩的类空间的使用率
 
 YGC: Number of young generation GC events.
-YGC: 年轻代GC事件的数量
+YGC: 新生代GC事件的数量
 
 YGCT: Young generation garbage collection time.
-YGCT: 年轻代垃圾收集的时间
+YGCT: 新生代垃圾收集的时间
 
 FGC: Number of full GC events.
 FGC: 完整GC事件的数量
