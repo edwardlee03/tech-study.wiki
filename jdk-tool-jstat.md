@@ -43,7 +43,7 @@ $ jstat -gcutil -h7 5942 1s
 ```
 -gcutil option
 Summary of garbage collection statistics.
-垃圾收集统计摘要。
+垃圾回收统计概述。
 
 S0: Survivor space 0 utilization as a percentage of the space's current capacity.
 S0: 幸存者区0的使用率（From Space，代数 >= 1）
@@ -58,7 +58,7 @@ O: Old space utilization as a percentage of the space's current capacity.
 O: 老年代空间的使用率（代数 >= 15）
 
 M: Metaspace utilization as a percentage of the space's current capacity.
-M: 元空间的使用率
+M: 元数据空间的使用率
 
 CCS: Compressed class space utilization as a percentage.
 CCS: 压缩的类空间的使用率
@@ -78,6 +78,39 @@ FGCT: 完整垃圾收集的时间
 GCT: Total garbage collection time.
 GCT: 总的垃圾收集时间
 ```
+
+## 类加载器统计 - Class loader statistics
+```
+$ jstat -class -h7 26014 1s
+Loaded  Bytes  Unloaded  Bytes     Time
+347417 475696.9   321929 432046.8     884.72
+347417 475696.9   321929 432046.8     884.72
+347422 475703.6   321929 432046.8     884.73
+347422 475703.6   321929 432046.8     884.73
+Loaded  Bytes  Unloaded  Bytes     Time
+347427 475710.3   321929 432046.8     884.74
+347427 475710.3   321929 432046.8     884.74
+347432 475717.0   321929 432046.8     884.75
+347432 475717.0   321929 432046.8     884.75
+347437 475723.8   321929 432046.8     884.75
+347444 475733.1   321929 432046.8     884.76
+```
+
+```
+-class option
+Class loader statistics.
+类加载器统计。
+
+Loaded: Number of classes loaded.
+Loaded: 加载的类的数量
+
+Unloaded: Number of classes unloaded.
+Unloaded: 未加载的类的数量
+
+Time: Time spent performing class loading and unloading operations.
+Time: 执行类加载和卸载操作花费的时间
+```
+
 
 ## GC堆统计 - Garbage-collected heap statistics
 ```
